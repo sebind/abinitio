@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0c1018" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <script>
+      try {
+        var saved = localStorage.getItem('laser-docs-color-scheme');
+        if (saved === 'light' || saved === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = saved;
+        }
+      } catch (e) {}
+    </script>
+    <title>LASER Docs — Computational Physics &amp; MD Notebooks</title>
+    <meta
+      name="description"
+      content="Interactive GitBook-style tutorial notebooks for Quantum ESPRESSO, PWTK, Yambo, EPW, Thermo_PW, and GROMACS."
+    />
+    <meta property="og:title" content="LASER Docs — Computational Physics & MD Notebooks" />
+    <meta
+      property="og:description"
+      content="Interactive GitBook-style tutorial notebooks for Quantum ESPRESSO, PWTK, Yambo, EPW, Thermo_PW, and GROMACS."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/abinitio/assets/index-BtG1UYJM.js"></script>
+    <link rel="modulepreload" crossorigin href="/abinitio/assets/react-vendor-BJfAOsc6.js">
+    <link rel="modulepreload" crossorigin href="/abinitio/assets/katex-CctG6YuP.js">
+    <link rel="modulepreload" crossorigin href="/abinitio/assets/docs-data-Dv0E7ZKQ.js">
+    <link rel="modulepreload" crossorigin href="/abinitio/assets/icons-B31W3LkW.js">
+    <link rel="modulepreload" crossorigin href="/abinitio/assets/prism-9gRZoeXr.js">
+    <link rel="stylesheet" crossorigin href="/abinitio/assets/katex-D3ZRy8TJ.css">
+    <link rel="stylesheet" crossorigin href="/abinitio/assets/index-D1dHgaNC.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
