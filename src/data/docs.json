@@ -1,8 +1,7 @@
 {
   "site": {
     "title": "LASER Docs",
-    "tagline": "Computational Materials Science & Molecular Dynamics Tutorial Notebooks",
-    "sourceUrl": "https://laser-5.gitbook.io/laser-docs"
+    "tagline": "Computational Materials Science & Molecular Dynamics Tutorial Notebooks"
   },
   "notebooks": [
     {
@@ -577,7 +576,6 @@
       "slug": "quantum-espresso",
       "title": "Quantum ESPRESSO",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/quantum-espresso",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/quantum-espresso",
@@ -616,7 +614,7 @@
         },
         {
           "type": "markdown",
-          "content": "[Hands on](https://laser-5.gitbook.io/laser-docs/hands-on.md)"
+          "content": "[Hands on](#/quantum-espresso/hands-on)"
         }
       ],
       "footnotes": [],
@@ -641,8 +639,8 @@
       "wordCount": 315,
       "readingTimeMin": 2,
       "codeBlockCount": 0,
-      "searchText": "About Quantum ESPRESSO solves the Kohn-Sham equation self-consistently via an input file. In QE input files, there are NAMELISTS and INPUT\\ CARDS . NAMELISTS variables have default values, and new values can be provided as required for a specific calculation. The variables can be declared in any specific order. On the other hand, the variables in the INPUT\\ CARDS must always be specified and in a specific order. Logically independent INPUT\\ CARDS may be organized in any order. There are three mandatory NAMELISTS in PWscf: 1. &CONTROL : specifies the flux of computation 2. &SYSTEM : specifies the system 3. &ELECTRONS : specifies the algorithms used to solve the Kohn-Sham equation There are two other NAMELISTS: &IONS and &CELLS , which need to be specified depending on the calculation. Three INPUT\\ CARDS: ATOMIC SPECIES , ATOMIC POSITIONS , and K POINTS in PWscf are mandatory. Note that Quantum ESPRESSO uses a primitive unit cell when CELL PARAMETERS are not provided. One can use any other type of cell, e.g., a conventional unit cell or a supercell, by specifying corresponding CELL PARAMETERS and ATOMIC POSITIONS . The input files are typically named with .in prefix, while output files are named with .out prefix for their easier identification. The input parameters are organized in &namelists followed by their fields or cards. The &control , &system , and &electrons name lists are required. There are also optional &cell and &ions , you must provide them if your calculation requires them. Most parameters in the namelists have default values which may or may not suit your needs ; however, some variables you must always provide. Comment lines can be added with lines starting with a ! like in FORTRAN. Also, parameter names are not case-sensitive as in FORTRAN, i.e., &control and &CONTROL are the same. Official documentation: Input file description https://www.google.com/url?q=https%3A%2F%2Fwww.quantum-espresso.org%2FDoc%2FINPUT PW.html\\&sa=D\\&sntz=1\\&usg=AOvVaw0tgrLuNNvQ44DOVAs5iU4X Hand-on tutorials and codes Hands on https://laser-5.gitbook.io/laser-docs/hands-on.md",
-      "rawMarkdown": "# Quantum ESPRESSO\n\n#### About\n\nQuantum ESPRESSO solves the Kohn-Sham equation self-consistently via an input file.\n\nIn QE input files, there are **NAMELISTS** and **INPUT\\_CARDS**. NAMELISTS variables have default values, and new values can be provided as required for a specific calculation. The variables can be declared in any specific order. On the other hand, the variables in the INPUT\\_CARDS must always be specified and in a specific order. Logically independent INPUT\\_CARDS may be organized in any order.\n\nThere are three mandatory NAMELISTS in PWscf:\n\n1. `&CONTROL`: specifies the flux of computation\n2. `&SYSTEM`: specifies the system\n3. `&ELECTRONS`: specifies the algorithms used to solve the Kohn-Sham equation\n\nThere are two other NAMELISTS: `&IONS` and `&CELLS`, which need to be specified depending on the calculation.\n\nThree INPUT\\_CARDS: `ATOMIC_SPECIES`, `ATOMIC_POSITIONS`, and `K_POINTS` in PWscf are mandatory.\n\nNote that Quantum ESPRESSO uses a primitive unit cell when `CELL_PARAMETERS` are not provided. One can use any other type of cell, e.g., a conventional unit cell or a supercell, by specifying corresponding `CELL_PARAMETERS` and `ATOMIC_POSITIONS`.\n\nThe input files are typically named with `.in` prefix, while output files are named with `.out` prefix for their easier identification. The input parameters are organized in `&namelists` followed by their fields or cards.\n\nThe `&control`, `&system`, and `&electrons` name lists are required. There are also optional `&cell` and `&ions`, you must provide them if your calculation requires them. Most parameters in the namelists have default values (which may or may not suit your needs); however, some variables you must always provide.\n\nComment lines can be added with lines starting with a `!` like in FORTRAN. Also, parameter names are not case-sensitive as in FORTRAN, i.e., `&control` and `&CONTROL` are the same.\n\n#### Official documentation: \n\n[Input file description](https://www.google.com/url?q=https%3A%2F%2Fwww.quantum-espresso.org%2FDoc%2FINPUT_PW.html\\&sa=D\\&sntz=1\\&usg=AOvVaw0tgrLuNNvQ44DOVAs5iU4X)\n\n#### Hand-on tutorials and codes\n\n[Hands on](https://laser-5.gitbook.io/laser-docs/hands-on.md)"
+      "searchText": "About Quantum ESPRESSO solves the Kohn-Sham equation self-consistently via an input file. In QE input files, there are NAMELISTS and INPUT\\ CARDS . NAMELISTS variables have default values, and new values can be provided as required for a specific calculation. The variables can be declared in any specific order. On the other hand, the variables in the INPUT\\ CARDS must always be specified and in a specific order. Logically independent INPUT\\ CARDS may be organized in any order. There are three mandatory NAMELISTS in PWscf: 1. &CONTROL : specifies the flux of computation 2. &SYSTEM : specifies the system 3. &ELECTRONS : specifies the algorithms used to solve the Kohn-Sham equation There are two other NAMELISTS: &IONS and &CELLS , which need to be specified depending on the calculation. Three INPUT\\ CARDS: ATOMIC SPECIES , ATOMIC POSITIONS , and K POINTS in PWscf are mandatory. Note that Quantum ESPRESSO uses a primitive unit cell when CELL PARAMETERS are not provided. One can use any other type of cell, e.g., a conventional unit cell or a supercell, by specifying corresponding CELL PARAMETERS and ATOMIC POSITIONS . The input files are typically named with .in prefix, while output files are named with .out prefix for their easier identification. The input parameters are organized in &namelists followed by their fields or cards. The &control , &system , and &electrons name lists are required. There are also optional &cell and &ions , you must provide them if your calculation requires them. Most parameters in the namelists have default values which may or may not suit your needs ; however, some variables you must always provide. Comment lines can be added with lines starting with a ! like in FORTRAN. Also, parameter names are not case-sensitive as in FORTRAN, i.e., &control and &CONTROL are the same. Official documentation: Input file description https://www.google.com/url?q=https%3A%2F%2Fwww.quantum-espresso.org%2FDoc%2FINPUT PW.html\\&sa=D\\&sntz=1\\&usg=AOvVaw0tgrLuNNvQ44DOVAs5iU4X Hand-on tutorials and codes Hands on #/quantum-espresso/hands-on",
+      "rawMarkdown": "# Quantum ESPRESSO\n\n#### About\n\nQuantum ESPRESSO solves the Kohn-Sham equation self-consistently via an input file.\n\nIn QE input files, there are **NAMELISTS** and **INPUT\\_CARDS**. NAMELISTS variables have default values, and new values can be provided as required for a specific calculation. The variables can be declared in any specific order. On the other hand, the variables in the INPUT\\_CARDS must always be specified and in a specific order. Logically independent INPUT\\_CARDS may be organized in any order.\n\nThere are three mandatory NAMELISTS in PWscf:\n\n1. `&CONTROL`: specifies the flux of computation\n2. `&SYSTEM`: specifies the system\n3. `&ELECTRONS`: specifies the algorithms used to solve the Kohn-Sham equation\n\nThere are two other NAMELISTS: `&IONS` and `&CELLS`, which need to be specified depending on the calculation.\n\nThree INPUT\\_CARDS: `ATOMIC_SPECIES`, `ATOMIC_POSITIONS`, and `K_POINTS` in PWscf are mandatory.\n\nNote that Quantum ESPRESSO uses a primitive unit cell when `CELL_PARAMETERS` are not provided. One can use any other type of cell, e.g., a conventional unit cell or a supercell, by specifying corresponding `CELL_PARAMETERS` and `ATOMIC_POSITIONS`.\n\nThe input files are typically named with `.in` prefix, while output files are named with `.out` prefix for their easier identification. The input parameters are organized in `&namelists` followed by their fields or cards.\n\nThe `&control`, `&system`, and `&electrons` name lists are required. There are also optional `&cell` and `&ions`, you must provide them if your calculation requires them. Most parameters in the namelists have default values (which may or may not suit your needs); however, some variables you must always provide.\n\nComment lines can be added with lines starting with a `!` like in FORTRAN. Also, parameter names are not case-sensitive as in FORTRAN, i.e., `&control` and `&CONTROL` are the same.\n\n#### Official documentation: \n\n[Input file description](https://www.google.com/url?q=https%3A%2F%2Fwww.quantum-espresso.org%2FDoc%2FINPUT_PW.html\\&sa=D\\&sntz=1\\&usg=AOvVaw0tgrLuNNvQ44DOVAs5iU4X)\n\n#### Hand-on tutorials and codes\n\n[Hands on](#/quantum-espresso/hands-on)"
     },
     "quantum-espresso/qe-installation": {
       "id": "quantum-espresso/qe-installation",
@@ -651,7 +649,6 @@
       "slug": "qe-installation",
       "title": "QE:Installation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/qe-installation",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/qe-installation",
@@ -1393,7 +1390,6 @@
       "slug": "tutorials-and-resources",
       "title": "Tutorials and resources",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/tutorials-and-resources",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/tutorials-and-resources",
@@ -1487,7 +1483,6 @@
       "slug": "pseudopotentials",
       "title": "Pseudopotentials",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pseudopotentials",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pseudopotentials",
@@ -1575,7 +1570,6 @@
       "slug": "hands-on",
       "title": "Hands-on",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -1585,7 +1579,7 @@
       "blocks": [
         {
           "type": "markdown",
-          "content": "- [scf calculation](https://laser-5.gitbook.io/laser-docs/hands-on/scf-calculation.md)\n- [Structure optimization](https://laser-5.gitbook.io/laser-docs/hands-on/structure-optimization.md)\n- [Density of states](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states.md)\n- [p-dos](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/p-dos.md)\n- [k-resolved dos](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/k-resolved-dos.md)\n- [Band structure](https://laser-5.gitbook.io/laser-docs/hands-on/band-structure.md)\n- [Properties - post processing](https://laser-5.gitbook.io/laser-docs/hands-on/properties-post-processing.md)\n- [Charge density - decomposed](https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md)\n- [Bader Charge Analysis](https://laser-5.gitbook.io/laser-docs/hands-on/bader-charge-analysis.md)\n- [Hubbard parameters](https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameters.md)\n- [DFT+U Calculation](https://laser-5.gitbook.io/laser-docs/hands-on/dft+u-calculation.md)\n- [Hubbard parameter](https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameter.md)\n- [Effective mass](https://laser-5.gitbook.io/laser-docs/hands-on/effective-mass.md)\n- [Properties-pp.x](https://laser-5.gitbook.io/laser-docs/hands-on/properties-pp.x.md)\n- [Phonon calcs](https://laser-5.gitbook.io/laser-docs/hands-on/phonon-calcs.md)\n- [IR and Raman spectra](https://laser-5.gitbook.io/laser-docs/hands-on/ir-and-raman-spectra.md)\n- [Magnetic system](https://laser-5.gitbook.io/laser-docs/hands-on/magnetic-system.md)\n- [Hybrid functional calculations](https://laser-5.gitbook.io/laser-docs/hands-on/hybrid-functional-calculations.md)"
+          "content": "- [scf calculation](#/quantum-espresso/hands-on/scf-calculation)\n- [Structure optimization](#/quantum-espresso/hands-on/structure-optimization)\n- [Density of states](#/quantum-espresso/hands-on/density-of-states)\n- [p-dos](#/quantum-espresso/hands-on/density-of-states/p-dos)\n- [k-resolved dos](#/quantum-espresso/hands-on/density-of-states/k-resolved-dos)\n- [Band structure](#/quantum-espresso/hands-on/band-structure)\n- [Properties - post processing](#/quantum-espresso/hands-on/properties-post-processing)\n- [Charge density - decomposed](#/quantum-espresso/hands-on/charge-density-decomposed)\n- [Bader Charge Analysis](#/quantum-espresso/hands-on/bader-charge-analysis)\n- [Hubbard parameters](#/quantum-espresso/hands-on/hubbard-parameters)\n- [DFT+U Calculation](#/quantum-espresso/hands-on/dft+u-calculation)\n- [Hubbard parameter](#/quantum-espresso/hands-on/hubbard-parameter)\n- [Effective mass](#/quantum-espresso/hands-on/effective-mass)\n- [Properties-pp.x](#/quantum-espresso/hands-on/properties-pp.x)\n- [Phonon calcs](#/quantum-espresso/hands-on/phonon-calcs)\n- [IR and Raman spectra](#/quantum-espresso/hands-on/ir-and-raman-spectra)\n- [Magnetic system](#/quantum-espresso/hands-on/magnetic-system)\n- [Hybrid functional calculations](#/quantum-espresso/hands-on/hybrid-functional-calculations)"
         }
       ],
       "footnotes": [],
@@ -1594,8 +1588,8 @@
       "wordCount": 79,
       "readingTimeMin": 1,
       "codeBlockCount": 0,
-      "searchText": "- scf calculation https://laser-5.gitbook.io/laser-docs/hands-on/scf-calculation.md - Structure optimization https://laser-5.gitbook.io/laser-docs/hands-on/structure-optimization.md - Density of states https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states.md - p-dos https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/p-dos.md - k-resolved dos https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/k-resolved-dos.md - Band structure https://laser-5.gitbook.io/laser-docs/hands-on/band-structure.md - Properties - post processing https://laser-5.gitbook.io/laser-docs/hands-on/properties-post-processing.md - Charge density - decomposed https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md - Bader Charge Analysis https://laser-5.gitbook.io/laser-docs/hands-on/bader-charge-analysis.md - Hubbard parameters https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameters.md - DFT+U Calculation https://laser-5.gitbook.io/laser-docs/hands-on/dft+u-calculation.md - Hubbard parameter https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameter.md - Effective mass https://laser-5.gitbook.io/laser-docs/hands-on/effective-mass.md - Properties-pp.x https://laser-5.gitbook.io/laser-docs/hands-on/properties-pp.x.md - Phonon calcs https://laser-5.gitbook.io/laser-docs/hands-on/phonon-calcs.md - IR and Raman spectra https://laser-5.gitbook.io/laser-docs/hands-on/ir-and-raman-spectra.md - Magnetic system https://laser-5.gitbook.io/laser-docs/hands-on/magnetic-system.md - Hybrid functional calculations https://laser-5.gitbook.io/laser-docs/hands-on/hybrid-functional-calculations.md",
-      "rawMarkdown": "# Hands-on\n\n- [scf calculation](https://laser-5.gitbook.io/laser-docs/hands-on/scf-calculation.md)\n- [Structure optimization](https://laser-5.gitbook.io/laser-docs/hands-on/structure-optimization.md)\n- [Density of states](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states.md)\n- [p-dos](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/p-dos.md)\n- [k-resolved dos](https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/k-resolved-dos.md)\n- [Band structure](https://laser-5.gitbook.io/laser-docs/hands-on/band-structure.md)\n- [Properties - post processing](https://laser-5.gitbook.io/laser-docs/hands-on/properties-post-processing.md)\n- [Charge density - decomposed](https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md)\n- [Bader Charge Analysis](https://laser-5.gitbook.io/laser-docs/hands-on/bader-charge-analysis.md)\n- [Hubbard parameters](https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameters.md)\n- [DFT+U Calculation](https://laser-5.gitbook.io/laser-docs/hands-on/dft+u-calculation.md)\n- [Hubbard parameter](https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameter.md)\n- [Effective mass](https://laser-5.gitbook.io/laser-docs/hands-on/effective-mass.md)\n- [Properties-pp.x](https://laser-5.gitbook.io/laser-docs/hands-on/properties-pp.x.md)\n- [Phonon calcs](https://laser-5.gitbook.io/laser-docs/hands-on/phonon-calcs.md)\n- [IR and Raman spectra](https://laser-5.gitbook.io/laser-docs/hands-on/ir-and-raman-spectra.md)\n- [Magnetic system](https://laser-5.gitbook.io/laser-docs/hands-on/magnetic-system.md)\n- [Hybrid functional calculations](https://laser-5.gitbook.io/laser-docs/hands-on/hybrid-functional-calculations.md)"
+      "searchText": "- scf calculation #/quantum-espresso/hands-on/scf-calculation - Structure optimization #/quantum-espresso/hands-on/structure-optimization - Density of states #/quantum-espresso/hands-on/density-of-states - p-dos #/quantum-espresso/hands-on/density-of-states/p-dos - k-resolved dos #/quantum-espresso/hands-on/density-of-states/k-resolved-dos - Band structure #/quantum-espresso/hands-on/band-structure - Properties - post processing #/quantum-espresso/hands-on/properties-post-processing - Charge density - decomposed #/quantum-espresso/hands-on/charge-density-decomposed - Bader Charge Analysis #/quantum-espresso/hands-on/bader-charge-analysis - Hubbard parameters #/quantum-espresso/hands-on/hubbard-parameters - DFT+U Calculation #/quantum-espresso/hands-on/dft+u-calculation - Hubbard parameter #/quantum-espresso/hands-on/hubbard-parameter - Effective mass #/quantum-espresso/hands-on/effective-mass - Properties-pp.x #/quantum-espresso/hands-on/properties-pp.x - Phonon calcs #/quantum-espresso/hands-on/phonon-calcs - IR and Raman spectra #/quantum-espresso/hands-on/ir-and-raman-spectra - Magnetic system #/quantum-espresso/hands-on/magnetic-system - Hybrid functional calculations #/quantum-espresso/hands-on/hybrid-functional-calculations",
+      "rawMarkdown": "# Hands-on\n\n- [scf calculation](#/quantum-espresso/hands-on/scf-calculation)\n- [Structure optimization](#/quantum-espresso/hands-on/structure-optimization)\n- [Density of states](#/quantum-espresso/hands-on/density-of-states)\n- [p-dos](#/quantum-espresso/hands-on/density-of-states/p-dos)\n- [k-resolved dos](#/quantum-espresso/hands-on/density-of-states/k-resolved-dos)\n- [Band structure](#/quantum-espresso/hands-on/band-structure)\n- [Properties - post processing](#/quantum-espresso/hands-on/properties-post-processing)\n- [Charge density - decomposed](#/quantum-espresso/hands-on/charge-density-decomposed)\n- [Bader Charge Analysis](#/quantum-espresso/hands-on/bader-charge-analysis)\n- [Hubbard parameters](#/quantum-espresso/hands-on/hubbard-parameters)\n- [DFT+U Calculation](#/quantum-espresso/hands-on/dft+u-calculation)\n- [Hubbard parameter](#/quantum-espresso/hands-on/hubbard-parameter)\n- [Effective mass](#/quantum-espresso/hands-on/effective-mass)\n- [Properties-pp.x](#/quantum-espresso/hands-on/properties-pp.x)\n- [Phonon calcs](#/quantum-espresso/hands-on/phonon-calcs)\n- [IR and Raman spectra](#/quantum-espresso/hands-on/ir-and-raman-spectra)\n- [Magnetic system](#/quantum-espresso/hands-on/magnetic-system)\n- [Hybrid functional calculations](#/quantum-espresso/hands-on/hybrid-functional-calculations)"
     },
     "quantum-espresso/hands-on/scf-calculation": {
       "id": "quantum-espresso/hands-on/scf-calculation",
@@ -1604,7 +1598,6 @@
       "slug": "hands-on/scf-calculation",
       "title": "scf calculation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/scf-calculation",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -1877,7 +1870,6 @@
       "slug": "hands-on/structure-optimization",
       "title": "Structure optimization",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/structure-optimization",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -1992,7 +1984,6 @@
       "slug": "hands-on/density-of-states",
       "title": "Density of states",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -2203,7 +2194,6 @@
       "slug": "hands-on/density-of-states/p-dos",
       "title": "p-dos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/p-dos",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -2394,7 +2384,6 @@
       "slug": "hands-on/density-of-states/k-resolved-dos",
       "title": "k-resolved dos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/density-of-states/k-resolved-dos",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -2553,7 +2542,6 @@
       "slug": "hands-on/band-structure",
       "title": "Band structure",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/band-structure",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -2877,7 +2865,6 @@
       "slug": "hands-on/properties-post-processing",
       "title": "Properties - post processing",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/properties-post-processing",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3030,7 +3017,6 @@
       "slug": "hands-on/charge-density-decomposed",
       "title": "Charge density - decomposed",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3124,7 +3110,6 @@
       "slug": "hands-on/bader-charge-analysis",
       "title": "Bader Charge Analysis",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/bader-charge-analysis",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3404,7 +3389,6 @@
       "slug": "hands-on/hubbard-parameters",
       "title": "Hubbard parameters",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameters",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3567,7 +3551,6 @@
       "slug": "hands-on/dft+u-calculation",
       "title": "DFT+U Calculation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/dft+u-calculation",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3725,7 +3708,6 @@
       "slug": "hands-on/hubbard-parameter",
       "title": "Hubbard parameter",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/hubbard-parameter",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -3898,7 +3880,6 @@
       "slug": "hands-on/effective-mass",
       "title": "Effective mass",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/effective-mass",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -4116,7 +4097,6 @@
       "slug": "hands-on/properties-pp.x",
       "title": "Properties-pp.x",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/properties-pp.x",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -4162,7 +4142,7 @@
         },
         {
           "type": "markdown",
-          "content": "[Decomposed charge density](https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md)"
+          "content": "[Decomposed charge density](#/quantum-espresso/hands-on/charge-density-decomposed)"
         },
         {
           "type": "heading",
@@ -4345,8 +4325,8 @@
       "wordCount": 714,
       "readingTimeMin": 4,
       "codeBlockCount": 1,
-      "searchText": "Methodology Run the SCF calculation - pw.x Run the PP calculation using pp.x Decomposed charge density https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md plot_num 0 = electron pseudo- charge density 1 = total potential V bare + V H + V xc 2 = local ionic potential V bare 3 = local density of states at specific energy or grid of energies\\ number of states per volume, in bohr^3, per energy unit, in Ry 4 = local density of electronic entropy 5 = STM images Tersoff and Hamann, PRB 31, 805 1985 https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805 6 = spin polarization rho up -rho down 7 = contribution of selected wavefunction s to the pseudo- charge density. For norm-conserving PPs, |psi|^2 psi =selected wavefunction . Noncollinear case: contribution of the given state to the charge or to the magnetization along the direction indicated by spin component 0 = charge, 1 = x, 2 = y, 3 = z 8 = electron localization function ELF 9 = charge density minus superposition of atomic densities 10 = integrated local density of states ILDOS from emin https://www.quantum-espresso.org/Doc/INPUT PP.html emin to emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax emin, emax in eV if emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax is not specified, emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax = E fermi 11 = the V bare + V H potential 12 = the sawtooth electric field potential if present 13 = the noncollinear magnetization. 17 = all-electron valence charge density can be performed for PAW calculations only requires a very dense real-space grid! 18 = The exchange and correlation magnetic field in the noncollinear case 19 = Reduced density gradient J. Chem. Theory Comput. 7, 625 2011 , doi:10.1021/ct100641a https://doi.org/10.1021/ct100641a Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions see also plot num = 20 20 = Product of the electron density charge and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot plot num = 19 21 = all-electron charge density valence+core . For PAW calculations only; requires a very dense real-space grid. 22 = kinetic energy density for meta-GGA and XDM only 123 = DORI: density overlap regions indicator doi: 10.1021/ct500490b https://doi.org/10.1021/ct500490b Implemented by D. Yang & Q.Liu &INPUTPP prefix = 'F2' outdir = './' filplot = 'F2.dat' ! file \"filplot\" contains the quantity selected by plot_num plot_num=7 kpoint = 1 ! K-point at which the VBM/CBM occurs kband = 1 ! band correspodning to VBM/CBM / &PLOT nfile = 1! the number of data files to read filepp(1) = 'F2.dat'! file containing the quantity to be plotted weight(1) = 1.0 iflag = 3! 3D plot output_format = 5! format suitable for XCRYSDEN (3D, using entire FFT grid) fileout = 'F2.xsf'! name of the file to which the plot is written / iflag 0 = 1D plot of the spherical average 1 = 1D plot 2 = 2D plot 3 = 3D plot 4 = 2D polar plot on a sphere output_format 0 = format suitable for gnuplot 1D 1 = obsolete format no longer supported 2 = format suitable for plotrho 2D 3 = format suitable for XCRYSDEN 2D or user-supplied 3D region 4 = obsolete format no longer supported 5 = format suitable for XCRYSDEN 3D, using entire FFT grid 6 = format as gaussian cube file 3D can be read by many programs 7 = format suitable for gnuplot 2D x, y, f x,y For identifying k-point, use \"verbosity='high' \" input tag and see the .band file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM. Use the .xsf file to visualize the decomposed charge density corresponding to VBM/CBM Charge Density Difference Methodology pw.x --> pp.x calculation of adsorbent+adsorbate system. pw.x --> pp.x calculation of isolated adsorbent in same cell size. pw.x --> pp.x calculation of isolated adsorbate in same cell size. Generate charge density files: .cube or .xsf files. Use Vesta: Edit --> volumetric data to subtract 2 and 3 from 1. Use an isosurface value between 10–30% of the maximum absolute value. Positive values - charge accumulation Negative values - charge depletion Try multiple values e.g., ±0.002, ±0.004, ±0.006 in XCrySDen or VESTA and check which one gives: Clear localization at adsorption sites Balanced visual contrast Suppression of numerical noise",
-      "rawMarkdown": "# Properties-pp.x\n\n## Methodology\n\n{% stepper %}\n{% step %}\nRun the SCF calculation - `pw.x`\n{% endstep %}\n\n{% step %}\nRun the PP calculation using `pp.x`\n{% endstep %}\n{% endstepper %}\n\n[Decomposed charge density](https://laser-5.gitbook.io/laser-docs/hands-on/charge-density-decomposed.md)\n\n### `plot_num`\n\n* `0` = electron (pseudo-) charge density\n* `1` = total potential `V_bare + V_H + V_xc`\n* `2` = local ionic potential `V_bare`\n* `3` = local density of states at specific energy or grid of energies\\\n  (number of states per volume, in bohr^3, per energy unit, in Ry)\n* `4` = local density of electronic entropy\n* `5` = STM images\n\n  Tersoff and Hamann, [PRB 31, 805 (1985)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805)\n* `6` = spin polarization (`rho(up)-rho(down)`)\n* `7` = contribution of selected wavefunction(s) to the (pseudo-)charge density.\n\n  For norm-conserving PPs,\n\n  `|psi|^2` (`psi`=selected wavefunction).\n\n  Noncollinear case:\n\n  contribution of the given state to the charge or to the magnetization along the direction indicated by `spin_component` (`0` = charge, `1` = x, `2` = y, `3` = z )\n* `8` = electron localization function (ELF)\n* `9` = charge density minus superposition of atomic densities\n* `10` = integrated local density of states (ILDOS)\n\n  from [emin](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emin) to [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) (emin, emax in eV)\n\n  if [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) is not specified, [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) = `E_fermi`\n* `11` = the `V_bare + V_H` potential\n* `12` = the sawtooth electric field potential (if present)\n* `13` = the noncollinear magnetization.\n* `17` = all-electron valence charge density\n\n  can be performed for PAW calculations only\n\n  requires a very dense real-space grid!\n* `18` = The exchange and correlation magnetic field in the noncollinear case\n* `19` = Reduced density gradient\n\n  ( J. Chem. Theory Comput. 7, 625 (2011), [doi:10.1021/ct100641a](https://doi.org/10.1021/ct100641a) )\n\n  Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions (see also `plot_num = 20`)\n* `20` = Product of the electron density (charge) and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot (`plot_num = 19`)\n* `21` = all-electron charge density (valence+core).\n\n  For PAW calculations only; requires a very dense real-space grid.\n* `22` = kinetic energy density (for meta-GGA and XDM only)\n* `123` = DORI: density overlap regions indicator\n\n  ( [doi: 10.1021/ct500490b](https://doi.org/10.1021/ct500490b)) Implemented by D. Yang & Q.Liu\n\n```\n&INPUTPP\n\nprefix = 'F2'\n\noutdir = './'\n\nfilplot = 'F2.dat'     ! file \"filplot\" contains the quantity selected by plot_num\n\nplot_num=7\n\nkpoint = 1 ! K-point at which the VBM/CBM occurs\n\nkband = 1 ! band correspodning to VBM/CBM\n\n/\n\n&PLOT\n\nnfile = 1! the number of data files to read\n\nfilepp(1) = 'F2.dat'! file containing the quantity to be plotted\n\nweight(1) = 1.0\n\niflag = 3! 3D plot\n\noutput_format = 5! format suitable for XCRYSDEN  (3D, using entire FFT grid)\n\nfileout = 'F2.xsf'! name of the file to which the plot is written\n\n/\n```\n\n### `iflag`\n\n* `0` = 1D plot of the spherical average\n* `1` = 1D plot\n* `2` = 2D plot\n* `3` = 3D plot\n* `4` = 2D polar plot on a sphere\n\n### `output_format`\n\n* `0` = format suitable for gnuplot (1D)\n* `1` = obsolete format no longer supported\n* `2` = format suitable for plotrho (2D)\n* `3` = format suitable for XCRYSDEN (2D or user-supplied 3D region)\n* `4` = obsolete format no longer supported\n* `5` = format suitable for XCRYSDEN (3D, using entire FFT grid)\n* `6` = format as gaussian cube file (3D) (can be read by many programs)\n* `7` = format suitable for gnuplot (2D) x, y, f(x,y)\n\n{% hint style=\"info\" %}\nFor identifying k-point, use `\"verbosity='high' \"` input tag and see the `.band` file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM.\n{% endhint %}\n\n* Use the `.xsf` file to visualize the decomposed charge density corresponding to VBM/CBM\n\n## Charge Density Difference\n\n### Methodology\n\n{% stepper %}\n{% step %}\n`pw.x` --> `pp.x` calculation of (adsorbent+adsorbate) system.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbent in same cell size.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbate in same cell size.\n{% endstep %}\n\n{% step %}\nGenerate charge density files: `.cube` or `.xsf` files.\n{% endstep %}\n\n{% step %}\nUse Vesta: Edit --> volumetric data to subtract 2 and 3 from 1.\n{% endstep %}\n{% endstepper %}\n\n{% hint style=\"info\" %}\nUse an isosurface value between 10–30% of the maximum absolute value.\n\n* Positive values - charge accumulation\n* Negative values - charge depletion\n\nTry multiple values (e.g., ±0.002, ±0.004, ±0.006) in XCrySDen or VESTA and check which one gives:\n\n* Clear localization at adsorption sites\n* Balanced visual contrast\n* Suppression of numerical noise\n  {% endhint %}"
+      "searchText": "Methodology Run the SCF calculation - pw.x Run the PP calculation using pp.x Decomposed charge density #/quantum-espresso/hands-on/charge-density-decomposed plot_num 0 = electron pseudo- charge density 1 = total potential V bare + V H + V xc 2 = local ionic potential V bare 3 = local density of states at specific energy or grid of energies\\ number of states per volume, in bohr^3, per energy unit, in Ry 4 = local density of electronic entropy 5 = STM images Tersoff and Hamann, PRB 31, 805 1985 https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805 6 = spin polarization rho up -rho down 7 = contribution of selected wavefunction s to the pseudo- charge density. For norm-conserving PPs, |psi|^2 psi =selected wavefunction . Noncollinear case: contribution of the given state to the charge or to the magnetization along the direction indicated by spin component 0 = charge, 1 = x, 2 = y, 3 = z 8 = electron localization function ELF 9 = charge density minus superposition of atomic densities 10 = integrated local density of states ILDOS from emin https://www.quantum-espresso.org/Doc/INPUT PP.html emin to emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax emin, emax in eV if emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax is not specified, emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax = E fermi 11 = the V bare + V H potential 12 = the sawtooth electric field potential if present 13 = the noncollinear magnetization. 17 = all-electron valence charge density can be performed for PAW calculations only requires a very dense real-space grid! 18 = The exchange and correlation magnetic field in the noncollinear case 19 = Reduced density gradient J. Chem. Theory Comput. 7, 625 2011 , doi:10.1021/ct100641a https://doi.org/10.1021/ct100641a Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions see also plot num = 20 20 = Product of the electron density charge and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot plot num = 19 21 = all-electron charge density valence+core . For PAW calculations only; requires a very dense real-space grid. 22 = kinetic energy density for meta-GGA and XDM only 123 = DORI: density overlap regions indicator doi: 10.1021/ct500490b https://doi.org/10.1021/ct500490b Implemented by D. Yang & Q.Liu &INPUTPP prefix = 'F2' outdir = './' filplot = 'F2.dat' ! file \"filplot\" contains the quantity selected by plot_num plot_num=7 kpoint = 1 ! K-point at which the VBM/CBM occurs kband = 1 ! band correspodning to VBM/CBM / &PLOT nfile = 1! the number of data files to read filepp(1) = 'F2.dat'! file containing the quantity to be plotted weight(1) = 1.0 iflag = 3! 3D plot output_format = 5! format suitable for XCRYSDEN (3D, using entire FFT grid) fileout = 'F2.xsf'! name of the file to which the plot is written / iflag 0 = 1D plot of the spherical average 1 = 1D plot 2 = 2D plot 3 = 3D plot 4 = 2D polar plot on a sphere output_format 0 = format suitable for gnuplot 1D 1 = obsolete format no longer supported 2 = format suitable for plotrho 2D 3 = format suitable for XCRYSDEN 2D or user-supplied 3D region 4 = obsolete format no longer supported 5 = format suitable for XCRYSDEN 3D, using entire FFT grid 6 = format as gaussian cube file 3D can be read by many programs 7 = format suitable for gnuplot 2D x, y, f x,y For identifying k-point, use \"verbosity='high' \" input tag and see the .band file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM. Use the .xsf file to visualize the decomposed charge density corresponding to VBM/CBM Charge Density Difference Methodology pw.x --> pp.x calculation of adsorbent+adsorbate system. pw.x --> pp.x calculation of isolated adsorbent in same cell size. pw.x --> pp.x calculation of isolated adsorbate in same cell size. Generate charge density files: .cube or .xsf files. Use Vesta: Edit --> volumetric data to subtract 2 and 3 from 1. Use an isosurface value between 10–30% of the maximum absolute value. Positive values - charge accumulation Negative values - charge depletion Try multiple values e.g., ±0.002, ±0.004, ±0.006 in XCrySDen or VESTA and check which one gives: Clear localization at adsorption sites Balanced visual contrast Suppression of numerical noise",
+      "rawMarkdown": "# Properties-pp.x\n\n## Methodology\n\n{% stepper %}\n{% step %}\nRun the SCF calculation - `pw.x`\n{% endstep %}\n\n{% step %}\nRun the PP calculation using `pp.x`\n{% endstep %}\n{% endstepper %}\n\n[Decomposed charge density](#/quantum-espresso/hands-on/charge-density-decomposed)\n\n### `plot_num`\n\n* `0` = electron (pseudo-) charge density\n* `1` = total potential `V_bare + V_H + V_xc`\n* `2` = local ionic potential `V_bare`\n* `3` = local density of states at specific energy or grid of energies\\\n  (number of states per volume, in bohr^3, per energy unit, in Ry)\n* `4` = local density of electronic entropy\n* `5` = STM images\n\n  Tersoff and Hamann, [PRB 31, 805 (1985)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805)\n* `6` = spin polarization (`rho(up)-rho(down)`)\n* `7` = contribution of selected wavefunction(s) to the (pseudo-)charge density.\n\n  For norm-conserving PPs,\n\n  `|psi|^2` (`psi`=selected wavefunction).\n\n  Noncollinear case:\n\n  contribution of the given state to the charge or to the magnetization along the direction indicated by `spin_component` (`0` = charge, `1` = x, `2` = y, `3` = z )\n* `8` = electron localization function (ELF)\n* `9` = charge density minus superposition of atomic densities\n* `10` = integrated local density of states (ILDOS)\n\n  from [emin](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emin) to [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) (emin, emax in eV)\n\n  if [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) is not specified, [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) = `E_fermi`\n* `11` = the `V_bare + V_H` potential\n* `12` = the sawtooth electric field potential (if present)\n* `13` = the noncollinear magnetization.\n* `17` = all-electron valence charge density\n\n  can be performed for PAW calculations only\n\n  requires a very dense real-space grid!\n* `18` = The exchange and correlation magnetic field in the noncollinear case\n* `19` = Reduced density gradient\n\n  ( J. Chem. Theory Comput. 7, 625 (2011), [doi:10.1021/ct100641a](https://doi.org/10.1021/ct100641a) )\n\n  Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions (see also `plot_num = 20`)\n* `20` = Product of the electron density (charge) and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot (`plot_num = 19`)\n* `21` = all-electron charge density (valence+core).\n\n  For PAW calculations only; requires a very dense real-space grid.\n* `22` = kinetic energy density (for meta-GGA and XDM only)\n* `123` = DORI: density overlap regions indicator\n\n  ( [doi: 10.1021/ct500490b](https://doi.org/10.1021/ct500490b)) Implemented by D. Yang & Q.Liu\n\n```\n&INPUTPP\n\nprefix = 'F2'\n\noutdir = './'\n\nfilplot = 'F2.dat'     ! file \"filplot\" contains the quantity selected by plot_num\n\nplot_num=7\n\nkpoint = 1 ! K-point at which the VBM/CBM occurs\n\nkband = 1 ! band correspodning to VBM/CBM\n\n/\n\n&PLOT\n\nnfile = 1! the number of data files to read\n\nfilepp(1) = 'F2.dat'! file containing the quantity to be plotted\n\nweight(1) = 1.0\n\niflag = 3! 3D plot\n\noutput_format = 5! format suitable for XCRYSDEN  (3D, using entire FFT grid)\n\nfileout = 'F2.xsf'! name of the file to which the plot is written\n\n/\n```\n\n### `iflag`\n\n* `0` = 1D plot of the spherical average\n* `1` = 1D plot\n* `2` = 2D plot\n* `3` = 3D plot\n* `4` = 2D polar plot on a sphere\n\n### `output_format`\n\n* `0` = format suitable for gnuplot (1D)\n* `1` = obsolete format no longer supported\n* `2` = format suitable for plotrho (2D)\n* `3` = format suitable for XCRYSDEN (2D or user-supplied 3D region)\n* `4` = obsolete format no longer supported\n* `5` = format suitable for XCRYSDEN (3D, using entire FFT grid)\n* `6` = format as gaussian cube file (3D) (can be read by many programs)\n* `7` = format suitable for gnuplot (2D) x, y, f(x,y)\n\n{% hint style=\"info\" %}\nFor identifying k-point, use `\"verbosity='high' \"` input tag and see the `.band` file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM.\n{% endhint %}\n\n* Use the `.xsf` file to visualize the decomposed charge density corresponding to VBM/CBM\n\n## Charge Density Difference\n\n### Methodology\n\n{% stepper %}\n{% step %}\n`pw.x` --> `pp.x` calculation of (adsorbent+adsorbate) system.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbent in same cell size.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbate in same cell size.\n{% endstep %}\n\n{% step %}\nGenerate charge density files: `.cube` or `.xsf` files.\n{% endstep %}\n\n{% step %}\nUse Vesta: Edit --> volumetric data to subtract 2 and 3 from 1.\n{% endstep %}\n{% endstepper %}\n\n{% hint style=\"info\" %}\nUse an isosurface value between 10–30% of the maximum absolute value.\n\n* Positive values - charge accumulation\n* Negative values - charge depletion\n\nTry multiple values (e.g., ±0.002, ±0.004, ±0.006) in XCrySDen or VESTA and check which one gives:\n\n* Clear localization at adsorption sites\n* Balanced visual contrast\n* Suppression of numerical noise\n  {% endhint %}"
     },
     "quantum-espresso/hands-on/phonon-calcs": {
       "id": "quantum-espresso/hands-on/phonon-calcs",
@@ -4355,7 +4335,6 @@
       "slug": "hands-on/phonon-calcs",
       "title": "Phonon calcs",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/phonon-calcs",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -4821,7 +4800,6 @@
       "slug": "hands-on/ir-and-raman-spectra",
       "title": "IR and Raman spectra",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/ir-and-raman-spectra",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -5119,7 +5097,6 @@
       "slug": "hands-on/magnetic-system",
       "title": "Magnetic system",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/magnetic-system",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -5357,7 +5334,6 @@
       "slug": "hands-on/hybrid-functional-calculations",
       "title": "Hybrid functional calculations",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hands-on/hybrid-functional-calculations",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hands-on",
@@ -5389,7 +5365,7 @@
           "blocks": [
             {
               "type": "markdown",
-              "content": "**Important:**\n\n[Use Norm Conserving PPs only](https://laser-5.gitbook.io/laser-docs/pseudopotentials.md)"
+              "content": "**Important:**\n\n[Use Norm Conserving PPs only](#/quantum-espresso/pseudopotentials)"
             }
           ]
         },
@@ -5453,8 +5429,8 @@
       "wordCount": 196,
       "readingTimeMin": 2,
       "codeBlockCount": 1,
-      "searchText": "Theory https://www.google.com/url?q=https%3A%2F%2Fwww-old.mpi-halle.mpg.de%2Fmpi%2Fpubli%2Fbr%2Fgross persoenlich%2FMG03.pdf\\&sa=D\\&sntz=1\\&usg=AOvVaw0iBSTsHMoFOHNQIdjieT3L Approach: pw.x + open grid.x + wannier90 For band structure calculations with hybrid XC functionals Note: HSE, B3LYP and PBE0 : Both, norm-conserving ONCV and ultrasoft/PAW pseudopotentials work. Important: Use Norm Conserving PPs only https://laser-5.gitbook.io/laser-docs/pseudopotentials.md PBE0 - PBE0 - 25% exact exchange, better for molecules HSE06 - HSE - Short-range screened hybrid, good for solids B3LYP - B3LYP - Common for molecules, expensive in solids Calculation SCF calculation scf.zno_hse.in &CONTROL calculation = 'scf' restart_mode = 'from_scratch' prefix = 'zno_hse' pseudo_dir = './pseudo/' outdir = './tmp/' tprnfor = .true. tstress = .true. / &SYSTEM ibrav = 4 a = 3.27897 c = 5.29152 nat = 4 ntyp = 2 ecutwfc = 60 ecutrho = 480 nbnd = 36 #increase more than k-s states input_dft = 'hse' nosym = .TRUE. nqx1 = 2 nqx2 = 2 nqx3 = 2 #q-mesh for Fock exchange (match k-points but smaller) exx_fraction = 0.25 x_gamma_extrapolation = .TRUE. exxdiv_treatment = 'gygi-baldereschi' / &ELECTRONS conv_thr = 1.0d-8 mixing_beta = 0.4 / ATOMIC_SPECIES Zn 65.38 Zn.pbe-nc.UPF #use norm-conserving PPs ATOMIC_POSITIONS (angstrom) Zn 0.000 0.000 0.000 O 1.600 0.000 0.000 K_POINTS automatic 4 4 4 0 0 0 Run: mpirun -np4pw.x-inpscf.zno hse.in>scf.zno hse.out",
-      "rawMarkdown": "# Hybrid functional calculations\n\n[Theory](https://www.google.com/url?q=https%3A%2F%2Fwww-old.mpi-halle.mpg.de%2Fmpi%2Fpubli%2Fbr%2Fgross_persoenlich%2FMG03.pdf\\&sa=D\\&sntz=1\\&usg=AOvVaw0iBSTsHMoFOHNQIdjieT3L)\n\nApproach: `pw.x + open_grid.x + wannier90`\n\nFor band structure calculations with hybrid XC functionals\n\n{% hint style=\"info\" %}\n**Note:**\n\n* HSE, B3LYP and PBE0 : Both, norm-conserving (ONCV) and ultrasoft/PAW pseudopotentials work.\n  {% endhint %}\n\n{% hint style=\"warning\" %}\n**Important:**\n\n[Use Norm Conserving PPs only](https://laser-5.gitbook.io/laser-docs/pseudopotentials.md)\n{% endhint %}\n\n* PBE0 - PBE0 - 25% exact exchange, better for molecules\n* HSE06 - HSE - Short-range screened hybrid, good for solids\n* B3LYP - B3LYP - Common for molecules, expensive in solids\n\n## Calculation\n\n### SCF calculation\n\n<pre data-title=\"scf.zno_hse.in\"><code>&#x26;CONTROL\n    calculation = 'scf'\n    restart_mode = 'from_scratch'\n    prefix = 'zno_hse'\n    pseudo_dir = './pseudo/'\n    outdir = './tmp/'\n    tprnfor = .true.\n    tstress = .true.\n/\n&#x26;SYSTEM\n    ibrav         = 4\n    a             = 3.27897\n    c             = 5.29152\n    nat = 4\n    ntyp = 2\n    ecutwfc = 60\n    ecutrho = 480\n<strong>    nbnd = 36                            #increase more than k-s states\n</strong>    input_dft = 'hse'\n    nosym = .TRUE.\n    nqx1 = 2\n    nqx2 = 2\n    nqx3 = 2                             #q-mesh for Fock exchange (match k-points but smaller)\n    exx_fraction = 0.25\n    x_gamma_extrapolation = .TRUE.\n    exxdiv_treatment = 'gygi-baldereschi'\n/\n&#x26;ELECTRONS\n    conv_thr = 1.0d-8\n    mixing_beta = 0.4\n/\nATOMIC_SPECIES\n    Zn  65.38  Zn.pbe-nc.UPF   #use norm-conserving PPs\nATOMIC_POSITIONS (angstrom)\n    Zn  0.000  0.000  0.000\n    O   1.600  0.000  0.000\nK_POINTS automatic\n    4 4 4 0 0 0\n</code></pre>\n\nRun: `mpirun -np4pw.x-inpscf.zno_hse.in>scf.zno_hse.out`"
+      "searchText": "Theory https://www.google.com/url?q=https%3A%2F%2Fwww-old.mpi-halle.mpg.de%2Fmpi%2Fpubli%2Fbr%2Fgross persoenlich%2FMG03.pdf\\&sa=D\\&sntz=1\\&usg=AOvVaw0iBSTsHMoFOHNQIdjieT3L Approach: pw.x + open grid.x + wannier90 For band structure calculations with hybrid XC functionals Note: HSE, B3LYP and PBE0 : Both, norm-conserving ONCV and ultrasoft/PAW pseudopotentials work. Important: Use Norm Conserving PPs only #/quantum-espresso/pseudopotentials PBE0 - PBE0 - 25% exact exchange, better for molecules HSE06 - HSE - Short-range screened hybrid, good for solids B3LYP - B3LYP - Common for molecules, expensive in solids Calculation SCF calculation scf.zno_hse.in &CONTROL calculation = 'scf' restart_mode = 'from_scratch' prefix = 'zno_hse' pseudo_dir = './pseudo/' outdir = './tmp/' tprnfor = .true. tstress = .true. / &SYSTEM ibrav = 4 a = 3.27897 c = 5.29152 nat = 4 ntyp = 2 ecutwfc = 60 ecutrho = 480 nbnd = 36 #increase more than k-s states input_dft = 'hse' nosym = .TRUE. nqx1 = 2 nqx2 = 2 nqx3 = 2 #q-mesh for Fock exchange (match k-points but smaller) exx_fraction = 0.25 x_gamma_extrapolation = .TRUE. exxdiv_treatment = 'gygi-baldereschi' / &ELECTRONS conv_thr = 1.0d-8 mixing_beta = 0.4 / ATOMIC_SPECIES Zn 65.38 Zn.pbe-nc.UPF #use norm-conserving PPs ATOMIC_POSITIONS (angstrom) Zn 0.000 0.000 0.000 O 1.600 0.000 0.000 K_POINTS automatic 4 4 4 0 0 0 Run: mpirun -np4pw.x-inpscf.zno hse.in>scf.zno hse.out",
+      "rawMarkdown": "# Hybrid functional calculations\n\n[Theory](https://www.google.com/url?q=https%3A%2F%2Fwww-old.mpi-halle.mpg.de%2Fmpi%2Fpubli%2Fbr%2Fgross_persoenlich%2FMG03.pdf\\&sa=D\\&sntz=1\\&usg=AOvVaw0iBSTsHMoFOHNQIdjieT3L)\n\nApproach: `pw.x + open_grid.x + wannier90`\n\nFor band structure calculations with hybrid XC functionals\n\n{% hint style=\"info\" %}\n**Note:**\n\n* HSE, B3LYP and PBE0 : Both, norm-conserving (ONCV) and ultrasoft/PAW pseudopotentials work.\n  {% endhint %}\n\n{% hint style=\"warning\" %}\n**Important:**\n\n[Use Norm Conserving PPs only](#/quantum-espresso/pseudopotentials)\n{% endhint %}\n\n* PBE0 - PBE0 - 25% exact exchange, better for molecules\n* HSE06 - HSE - Short-range screened hybrid, good for solids\n* B3LYP - B3LYP - Common for molecules, expensive in solids\n\n## Calculation\n\n### SCF calculation\n\n<pre data-title=\"scf.zno_hse.in\"><code>&#x26;CONTROL\n    calculation = 'scf'\n    restart_mode = 'from_scratch'\n    prefix = 'zno_hse'\n    pseudo_dir = './pseudo/'\n    outdir = './tmp/'\n    tprnfor = .true.\n    tstress = .true.\n/\n&#x26;SYSTEM\n    ibrav         = 4\n    a             = 3.27897\n    c             = 5.29152\n    nat = 4\n    ntyp = 2\n    ecutwfc = 60\n    ecutrho = 480\n<strong>    nbnd = 36                            #increase more than k-s states\n</strong>    input_dft = 'hse'\n    nosym = .TRUE.\n    nqx1 = 2\n    nqx2 = 2\n    nqx3 = 2                             #q-mesh for Fock exchange (match k-points but smaller)\n    exx_fraction = 0.25\n    x_gamma_extrapolation = .TRUE.\n    exxdiv_treatment = 'gygi-baldereschi'\n/\n&#x26;ELECTRONS\n    conv_thr = 1.0d-8\n    mixing_beta = 0.4\n/\nATOMIC_SPECIES\n    Zn  65.38  Zn.pbe-nc.UPF   #use norm-conserving PPs\nATOMIC_POSITIONS (angstrom)\n    Zn  0.000  0.000  0.000\n    O   1.600  0.000  0.000\nK_POINTS automatic\n    4 4 4 0 0 0\n</code></pre>\n\nRun: `mpirun -np4pw.x-inpscf.zno_hse.in>scf.zno_hse.out`"
     },
     "quantum-espresso/pwtk-workflows": {
       "id": "quantum-espresso/pwtk-workflows",
@@ -5463,7 +5439,6 @@
       "slug": "pwtk-workflows",
       "title": "PWTK-workflows",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -5643,7 +5618,6 @@
       "slug": "pwtk-workflows/installation",
       "title": "Installation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/installation",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -5836,7 +5810,6 @@
       "slug": "pwtk-workflows/convergence-test",
       "title": "Convergence test",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/convergence-test",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -5945,7 +5918,6 @@
       "slug": "pwtk-workflows/properties",
       "title": "properties",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/properties",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -5995,7 +5967,6 @@
       "slug": "pwtk-workflows/pdos-ldos",
       "title": "pdos ldos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/pdos-ldos",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -6090,7 +6061,6 @@
       "slug": "pwtk-workflows/basics",
       "title": "Basics",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/basics",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -6265,7 +6235,6 @@
       "slug": "pwtk-workflows/visualize",
       "title": "Visualize",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/pwtk-workflows/visualize",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/pwtk-workflows",
@@ -6311,7 +6280,6 @@
       "slug": "tools-for-qe",
       "title": "Tools for QE",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/tools-for-qe",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/tools-for-qe",
@@ -6546,7 +6514,6 @@
       "slug": "td-dft-organic-molecule",
       "title": "TD-DFT organic molecule",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/td-dft-organic-molecule",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/td-dft-organic-molecule",
@@ -6784,7 +6751,6 @@
       "slug": "lattice-const_bulk-modulus",
       "title": "Lattice const_Bulk modulus",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/lattice-const_bulk-modulus",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/lattice-const_bulk-modulus",
@@ -6873,7 +6839,6 @@
       "slug": "optical-ppts-epsilon.x",
       "title": "Optical ppts: epsilon.x",
       "description": "Joint density of states (JDOS), dielectric function and theoretical EELS",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/optical-ppts-epsilon.x",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/optical-ppts-epsilon.x",
@@ -7068,7 +7033,6 @@
       "slug": "elastic-exciting",
       "title": "ElaStic@exciting",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/elastic-exciting",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/elastic-exciting",
@@ -7215,7 +7179,6 @@
       "slug": "vib-mol-spectra",
       "title": "Vib-Mol-Spectra",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/vib-mol-spectra",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/vib-mol-spectra",
@@ -7274,7 +7237,6 @@
       "slug": "thermo_pw",
       "title": "Thermo_PW",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/thermo_pw",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/thermo_pw",
@@ -7291,7 +7253,7 @@
         },
         {
           "type": "markdown",
-          "content": "* Elastic constants\n* Modulus\n* Phonon dispersion curve\n* Thermodynamic properties\n* Debye temperature\n\nIn order to make a calculation with THERMO\\_PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO.\n\n[Hands-on](https://laser-5.gitbook.io/laser-docs/thermo_pw/hands-on.md)"
+          "content": "* Elastic constants\n* Modulus\n* Phonon dispersion curve\n* Thermodynamic properties\n* Debye temperature\n\nIn order to make a calculation with THERMO\\_PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO.\n\n[Hands-on](#/quantum-espresso/thermo_pw/hands-on)"
         },
         {
           "type": "heading",
@@ -7478,8 +7440,8 @@
       "wordCount": 225,
       "readingTimeMin": 2,
       "codeBlockCount": 4,
-      "searchText": "Properties Elastic constants Modulus Phonon dispersion curve Thermodynamic properties Debye temperature In order to make a calculation with THERMO\\ PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO. Hands-on https://laser-5.gitbook.io/laser-docs/thermo pw/hands-on.md Installation Download Thermo\\ pw http://people.sissa.it/%7Edalcorso/thermo pw/thermo pw.1.9.1.tar.gz gunzip thermo_pw.1.9.1.tar.gz Put this directory inside the main Quantum ESPRESSO QE directory, cd here and type, ~/qe-7.3.1/thermo_pw$ make join_qe cd to the main QE directory and type, ~/qe-7.3.1$ ./configure ~/qe-7.3.1$ make thermo_pw Now you should have the file thermo pw.x in the QE/bin directory and you can run the examples. Required packages 1. asymptote http://asymptote.sourceforge.net/ package: to plot the Brillouin zone 2. gnuplot http://www.gnuplot.info/ package Please check the quick-help page before running, for possible patches to this version. Uninstall cd here and type make leave_qe Then remove this directory. NB: This code substitutes the main Makefile, and the files install/makedeps.sh and install/plugins makefile of the QE distribution. Only after typing make leave qe the original files are copied in the QE distribution. If you just remove the thermo pw directory the files of the QE package are not restored and you could have problems to reinstall thermo pw . THERMO\\ PW Tutorial https://people.sissa.it/~dalcorso/thermo pw/tutorial/tutorial.html 📒 Notes and info. Thermo\\ pw needs to know the Bravais lattice number Therefore, pw.x input with ibrav=0 + primitive lattice vectors of the Bravais lattice is not recommended.",
-      "rawMarkdown": "# Thermo\\_PW\n\n## Properties\n\n* Elastic constants\n* Modulus\n* Phonon dispersion curve\n* Thermodynamic properties\n* Debye temperature\n\nIn order to make a calculation with THERMO\\_PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO.\n\n[Hands-on](https://laser-5.gitbook.io/laser-docs/thermo_pw/hands-on.md)\n\n## Installation\n\n{% stepper %}\n{% step %}\n[Download Thermo\\_pw](http://people.sissa.it/%7Edalcorso/thermo_pw/thermo_pw.1.9.1.tar.gz)\n\n```bash\ngunzip thermo_pw.1.9.1.tar.gz\n```\n\n{% endstep %}\n\n{% step %}\nPut this directory inside the main Quantum ESPRESSO (QE) directory, cd here and type,\n\n```bash\n~/qe-7.3.1/thermo_pw$ make join_qe\n```\n\n{% endstep %}\n\n{% step %}\ncd to the main QE directory and type,\n\n```bash\n~/qe-7.3.1$ ./configure\n~/qe-7.3.1$ make thermo_pw\n```\n\n{% endstep %}\n\n{% step %}\nNow you should have the file `thermo_pw.x` in the QE/bin directory and you can run the examples.\n{% endstep %}\n{% endstepper %}\n\n### Required packages\n\n1. [asymptote](http://asymptote.sourceforge.net/) package: to plot the Brillouin zone\n2. [gnuplot](http://www.gnuplot.info/) package\n\nPlease check the quick-help page before running, for possible patches to this version.\n\n### Uninstall\n\ncd here and type\n\n```bash\nmake leave_qe\n```\n\nThen remove this directory.\n\n{% hint style=\"info\" %}\nNB: This code substitutes the main Makefile, and the files `install/makedeps.sh` and `install/plugins_makefile` of the QE distribution. Only after typing `make leave_qe` the original files are copied in the QE distribution. If you just remove the `thermo_pw` directory the files of the QE package are not restored and you could have problems to reinstall `thermo_pw`.\n{% endhint %}\n\n[THERMO\\_PW Tutorial](https://people.sissa.it/~dalcorso/thermo_pw/tutorial/tutorial.html)\n\n📒 Notes and info.\n\n* Thermo\\_pw needs to know the Bravais lattice number (Therefore, `pw.x` input with `ibrav=0 + primitive lattice vectors of the Bravais lattice is not recommended.`"
+      "searchText": "Properties Elastic constants Modulus Phonon dispersion curve Thermodynamic properties Debye temperature In order to make a calculation with THERMO\\ PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO. Hands-on #/quantum-espresso/thermo pw/hands-on.md Installation Download Thermo\\ pw http://people.sissa.it/%7Edalcorso/thermo pw/thermo pw.1.9.1.tar.gz gunzip thermo_pw.1.9.1.tar.gz Put this directory inside the main Quantum ESPRESSO QE directory, cd here and type, ~/qe-7.3.1/thermo_pw$ make join_qe cd to the main QE directory and type, ~/qe-7.3.1$ ./configure ~/qe-7.3.1$ make thermo_pw Now you should have the file thermo pw.x in the QE/bin directory and you can run the examples. Required packages 1. asymptote http://asymptote.sourceforge.net/ package: to plot the Brillouin zone 2. gnuplot http://www.gnuplot.info/ package Please check the quick-help page before running, for possible patches to this version. Uninstall cd here and type make leave_qe Then remove this directory. NB: This code substitutes the main Makefile, and the files install/makedeps.sh and install/plugins makefile of the QE distribution. Only after typing make leave qe the original files are copied in the QE distribution. If you just remove the thermo pw directory the files of the QE package are not restored and you could have problems to reinstall thermo pw . THERMO\\ PW Tutorial https://people.sissa.it/~dalcorso/thermo pw/tutorial/tutorial.html 📒 Notes and info. Thermo\\ pw needs to know the Bravais lattice number Therefore, pw.x input with ibrav=0 + primitive lattice vectors of the Bravais lattice is not recommended.",
+      "rawMarkdown": "# Thermo\\_PW\n\n## Properties\n\n* Elastic constants\n* Modulus\n* Phonon dispersion curve\n* Thermodynamic properties\n* Debye temperature\n\nIn order to make a calculation with THERMO\\_PW you need an input file for the pw\\.x code of QUANTUM ESPRESSO.\n\n[Hands-on](#/quantum-espresso/thermo_pw/hands-on)\n\n## Installation\n\n{% stepper %}\n{% step %}\n[Download Thermo\\_pw](http://people.sissa.it/%7Edalcorso/thermo_pw/thermo_pw.1.9.1.tar.gz)\n\n```bash\ngunzip thermo_pw.1.9.1.tar.gz\n```\n\n{% endstep %}\n\n{% step %}\nPut this directory inside the main Quantum ESPRESSO (QE) directory, cd here and type,\n\n```bash\n~/qe-7.3.1/thermo_pw$ make join_qe\n```\n\n{% endstep %}\n\n{% step %}\ncd to the main QE directory and type,\n\n```bash\n~/qe-7.3.1$ ./configure\n~/qe-7.3.1$ make thermo_pw\n```\n\n{% endstep %}\n\n{% step %}\nNow you should have the file `thermo_pw.x` in the QE/bin directory and you can run the examples.\n{% endstep %}\n{% endstepper %}\n\n### Required packages\n\n1. [asymptote](http://asymptote.sourceforge.net/) package: to plot the Brillouin zone\n2. [gnuplot](http://www.gnuplot.info/) package\n\nPlease check the quick-help page before running, for possible patches to this version.\n\n### Uninstall\n\ncd here and type\n\n```bash\nmake leave_qe\n```\n\nThen remove this directory.\n\n{% hint style=\"info\" %}\nNB: This code substitutes the main Makefile, and the files `install/makedeps.sh` and `install/plugins_makefile` of the QE distribution. Only after typing `make leave_qe` the original files are copied in the QE distribution. If you just remove the `thermo_pw` directory the files of the QE package are not restored and you could have problems to reinstall `thermo_pw`.\n{% endhint %}\n\n[THERMO\\_PW Tutorial](https://people.sissa.it/~dalcorso/thermo_pw/tutorial/tutorial.html)\n\n📒 Notes and info.\n\n* Thermo\\_pw needs to know the Bravais lattice number (Therefore, `pw.x` input with `ibrav=0 + primitive lattice vectors of the Bravais lattice is not recommended.`"
     },
     "quantum-espresso/thermo_pw/hands-on": {
       "id": "quantum-espresso/thermo_pw/hands-on",
@@ -7488,7 +7450,6 @@
       "slug": "thermo_pw/hands-on",
       "title": "Hands-on",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/thermo_pw/hands-on",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/thermo_pw",
@@ -7575,7 +7536,6 @@
       "slug": "boltztrap2",
       "title": "BoltzTrap2",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/boltztrap2",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/boltztrap2",
@@ -7762,7 +7722,6 @@
       "slug": "epw-software-project",
       "title": "EPW Software Project",
       "description": "EPW is an open-source code for first-principles calculations of electron-phonon interactions and related materials properties.",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/epw-software-project",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/epw-software-project",
@@ -8267,7 +8226,6 @@
       "slug": "hot-carrier-distri",
       "title": "Hot-carrier distri",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/hot-carrier-distri",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/hot-carrier-distri",
@@ -8313,7 +8271,6 @@
       "slug": "yambo-code",
       "title": "Yambo code",
       "description": "To describe excited-state properties of realistic materials.",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/yambo-code",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/yambo-code",
@@ -8342,7 +8299,6 @@
       "slug": "computational-hydrogen-electrode",
       "title": "Computational Hydrogen Electrode",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/computational-hydrogen-electrode",
       "breadcrumbs": [
         {
           "id": "quantum-espresso/computational-hydrogen-electrode",
@@ -8426,7 +8382,7 @@
       "readingTimeMin": 3,
       "codeBlockCount": 0,
       "searchText": "The Computational Hydrogen Electrode model is a computational approach used in electrochemical studies to simulate reactions occurring at the electrode-electrolyte interface. It serves as a reference electrode in computational simulations, enabling the calculation of reaction energies and potentials relative to the hydrogen electrode. To obtain a free energy diagram using the CHE model, you would need to perform calculations using density functional theory DFT methods or other suitable computational approaches. These calculations involve considering the initial and final states of the reaction, calculating the energy differences, and determining the reaction barriers. The resulting energy profile can then be used to analyze the reaction mechanism and determine the thermodynamic feasibility of the process. Adsorption free energy of intermediates and adsorbed atoms can be described by: Where ΔU equals ΔE, which is the electronic energy calculated from DFT. TΔS and ΔZPE are entropy corrections and zero-point energy, respectively. They are taken from DFT frequency calculations. 1. Estimation of Free Energies (G) with corrections The free energy G of a surface-bound species X\\ where X can represent the adsorbed reactant A\\ , reference A\\ +H\\ , product AH\\ or explicitly solvated A\\ + n H2O species is calculated using Equation 1 and includes vibrational correction terms that correct the free energy from 0 K to 298 K. where E <sup>DFT</sup> refers to the 0 K DFT energy, E<sup>ZPVE</sup> is the zero-point vibrational energy, and U<sup>vib</sup> and TS<sup>vib</sup> represents the internal energy and vibrational entropic corrections of the constituent at room temperature 298 K . 2. Estimation of potential-dependent reaction energies ΔG(U) The electrode potential U dependent reaction free energy change ΔG of elementary electrochemical reactions is calculated on a reversible hydrogen electrode V-RHE scale using the computational hydrogen electrode CHE approach\\ 42 . In this approach, the equivalence in the chemical potentials of a proton-electron pair GH+ + e − and a hydrogen molecule GH2 at 0 VRHE at all pH values allows equating their free energies and applying a linear shift in potential by –eU. All U values in this study are on the RHE scale. The relative free energy of a general elementary reduction reaction Equation 2 is shown in Equation 3 . where GAH\\ is the ZPVE and TS corrected free energy of the product, GA\\ is the corrected free energy of the reactant, G\\ denotes the free energy of the clean electrode surface, GH2 is the free energy of gas-phase H2 at 300 K and e is the elementary positive charge.",
-      "rawMarkdown": "# Computational Hydrogen Electrode\n\nThe Computational Hydrogen Electrode model is a computational approach used in electrochemical studies to simulate reactions occurring at the electrode-electrolyte interface. It serves as a reference electrode in computational simulations, enabling the calculation of reaction energies and potentials relative to the hydrogen electrode.\n\nTo obtain a free energy diagram using the CHE model, you would need to perform calculations using density functional theory (DFT) methods or other suitable computational approaches. These calculations involve considering the initial and final states of the reaction, calculating the energy differences, and determining the reaction barriers. The resulting energy profile can then be used to analyze the reaction mechanism and determine the thermodynamic feasibility of the process.\n\nAdsorption free energy of intermediates and adsorbed atoms can be described by:\n\n<div data-with-frame=\"true\"><figure><img src=\"https://3259009410-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FLyzuYJPSfRvvI6Y1a0vh%2Fuploads%2FRJivYXFERD1CyLDMPKgR%2Fimage.png?alt=media&amp;token=680f499b-cacc-4f64-99f3-66e012d1b4d9\" alt=\"\"><figcaption></figcaption></figure></div>\n\nWhere ΔU equals ΔE, which is the electronic energy calculated from DFT. TΔS and ΔZPE are entropy corrections and zero-point energy, respectively. They are taken from DFT frequency calculations.\n\n### 1. Estimation of Free Energies (G) with corrections \n\nThe free energy G of a surface-bound species X\\* (where X can represent the adsorbed reactant (A\\*), reference (A\\*+H\\*), product (AH\\*) or explicitly solvated (A\\*+ n H2O) species) is calculated using Equation (1) and includes vibrational correction terms that correct the free energy from 0 K to 298 K.\n\n<figure><img src=\"https://3259009410-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FLyzuYJPSfRvvI6Y1a0vh%2Fuploads%2FOC4R087wtqUKDnIrRPbc%2Fimage.png?alt=media&amp;token=94dfe409-03fe-4106-ac1a-b65668c59e6d\" alt=\"\"><figcaption></figcaption></figure>\n\nwhere E <sup>DFT</sup> refers to the 0 K DFT energy, E<sup>ZPVE</sup> is the zero-point vibrational energy, and U<sup>vib</sup> and TS<sup>vib</sup> represents the internal energy and vibrational entropic corrections of the constituent at room temperature (298 K).\n\n### 2. Estimation of potential-dependent reaction energies ΔG(U)\n\nThe electrode potential (U) dependent reaction free energy change ΔG of elementary  electrochemical reactions is calculated on a reversible hydrogen electrode (V-RHE) scale using  the computational hydrogen electrode (CHE) approach\\[42]. In this approach, the equivalence in  the chemical potentials of a proton-electron pair (GH+ + e −) and a hydrogen molecule (GH2 ) at 0 VRHE at all pH values allows equating their free energies and applying a linear shift in potential  by –eU. All U values in this study are on the RHE scale. The relative free energy of a general  elementary reduction reaction (Equation (2)) is shown in Equation (3).\n\n<figure><img src=\"https://3259009410-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FLyzuYJPSfRvvI6Y1a0vh%2Fuploads%2FaVIcehWtxZOb4qTgK8JL%2Fimage.png?alt=media&amp;token=e713f9f6-7ee1-4a8d-a11e-96dee2531703\" alt=\"\" width=\"170\"><figcaption></figcaption></figure>\n\nwhere GAH\\* is the ZPVE and TS corrected free energy of the product, GA\\* is the corrected free energy of the reactant, G\\* denotes the free energy of the clean electrode surface, GH2 is the free energy of gas-phase H2 at 300 K and e is the elementary positive charge."
+      "rawMarkdown": "# Computational Hydrogen Electrode\n\nThe Computational Hydrogen Electrode model is a computational approach used in electrochemical studies to simulate reactions occurring at the electrode-electrolyte interface. It serves as a reference electrode in computational simulations, enabling the calculation of reaction energies and potentials relative to the hydrogen electrode.\n\nTo obtain a free energy diagram using the CHE model, you would need to perform calculations using density functional theory (DFT) methods or other suitable computational approaches. These calculations involve considering the initial and final states of the reaction, calculating the energy differences, and determining the reaction barriers. The resulting energy profile can then be used to analyze the reaction mechanism and determine the thermodynamic feasibility of the process.\n\nAdsorption free energy of intermediates and adsorbed atoms can be described by:\n\n<div data-with-frame=\"true\"><figure><img src=\"./images/che-1.png\" alt=\"\"><figcaption></figcaption></figure></div>\n\nWhere ΔU equals ΔE, which is the electronic energy calculated from DFT. TΔS and ΔZPE are entropy corrections and zero-point energy, respectively. They are taken from DFT frequency calculations.\n\n### 1. Estimation of Free Energies (G) with corrections \n\nThe free energy G of a surface-bound species X\\* (where X can represent the adsorbed reactant (A\\*), reference (A\\*+H\\*), product (AH\\*) or explicitly solvated (A\\*+ n H2O) species) is calculated using Equation (1) and includes vibrational correction terms that correct the free energy from 0 K to 298 K.\n\n<figure><img src=\"./images/che-2.png\" alt=\"\"><figcaption></figcaption></figure>\n\nwhere E <sup>DFT</sup> refers to the 0 K DFT energy, E<sup>ZPVE</sup> is the zero-point vibrational energy, and U<sup>vib</sup> and TS<sup>vib</sup> represents the internal energy and vibrational entropic corrections of the constituent at room temperature (298 K).\n\n### 2. Estimation of potential-dependent reaction energies ΔG(U)\n\nThe electrode potential (U) dependent reaction free energy change ΔG of elementary  electrochemical reactions is calculated on a reversible hydrogen electrode (V-RHE) scale using  the computational hydrogen electrode (CHE) approach\\[42]. In this approach, the equivalence in  the chemical potentials of a proton-electron pair (GH+ + e −) and a hydrogen molecule (GH2 ) at 0 VRHE at all pH values allows equating their free energies and applying a linear shift in potential  by –eU. All U values in this study are on the RHE scale. The relative free energy of a general  elementary reduction reaction (Equation (2)) is shown in Equation (3).\n\n<figure><img src=\"./images/che-3.png\" alt=\"\" width=\"170\"><figcaption></figcaption></figure>\n\nwhere GAH\\* is the ZPVE and TS corrected free energy of the product, GA\\* is the corrected free energy of the reactant, G\\* denotes the free energy of the clean electrode surface, GH2 is the free energy of gas-phase H2 at 300 K and e is the elementary positive charge."
     },
     "gromacs/gromacs": {
       "id": "gromacs/gromacs",
@@ -8435,7 +8391,6 @@
       "slug": "gromacs/gromacs",
       "title": "GROMACS",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/gromacs",
       "breadcrumbs": [
         {
           "id": "gromacs/gromacs",
@@ -8477,7 +8432,6 @@
       "slug": "gromacs/installation",
       "title": "Installation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/installation",
       "breadcrumbs": [
         {
           "id": "gromacs/installation",
@@ -8618,7 +8572,6 @@
       "slug": "gromacs/workflow",
       "title": "Workflow",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/workflow",
       "breadcrumbs": [
         {
           "id": "gromacs/workflow",
@@ -9423,7 +9376,6 @@
       "slug": "gromacs/analysis",
       "title": "Analysis",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/analysis",
       "breadcrumbs": [
         {
           "id": "gromacs/analysis",
@@ -9550,7 +9502,6 @@
       "slug": "gromacs/hands-on",
       "title": "Hands-on",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -9560,7 +9511,7 @@
       "blocks": [
         {
           "type": "markdown",
-          "content": "- [Convergence test](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/convergence-test.md)\n- [scf calculation](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/scf-calculation.md)\n- [Structure optimization](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/structure-optimization.md)\n- [Density of states](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states.md)\n- [pdos ldos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/pdos-ldos.md)\n- [k-resolved dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/k-resolved-dos.md)\n- [Band structure](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/band-structure.md)\n- [properties](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties.md)\n- [Charge density - decomposed](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md)\n- [Hubbard parameters](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameters.md)\n- [DFT+U Calculation](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/dft+u-calculation.md)\n- [Hubbard parameter](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameter.md)\n- [Effective mass](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/effective-mass.md)\n- [density-of-states](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1.md)\n- [p-dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md)\n- [Properties-pp.x](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties-pp.x.md)\n- [Phonon calcs](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/phonon-calcs.md)\n- [IR and Raman spectra](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/ir-and-raman-spectra.md)"
+          "content": "- [Convergence test](#/gromacs/hands-on/convergence-test)\n- [scf calculation](#/gromacs/hands-on/scf-calculation)\n- [Structure optimization](#/gromacs/hands-on/structure-optimization)\n- [Density of states](#/gromacs/hands-on/density-of-states)\n- [pdos ldos](#/gromacs/hands-on/density-of-states/pdos-ldos)\n- [k-resolved dos](#/gromacs/hands-on/density-of-states/k-resolved-dos)\n- [Band structure](#/gromacs/hands-on/band-structure)\n- [properties](#/gromacs/hands-on/properties)\n- [Charge density - decomposed](#/gromacs/hands-on/charge-density-decomposed)\n- [Hubbard parameters](#/gromacs/hands-on/hubbard-parameters)\n- [DFT+U Calculation](#/gromacs/hands-on/dft+u-calculation)\n- [Hubbard parameter](#/gromacs/hands-on/hubbard-parameter)\n- [Effective mass](#/gromacs/hands-on/effective-mass)\n- [density-of-states](#/gromacs/hands-on/density-of-states-1)\n- [p-dos](#/gromacs/hands-on/density-of-states-1/p-dos)\n- [Properties-pp.x](#/gromacs/hands-on/properties-pp.x)\n- [Phonon calcs](#/gromacs/hands-on/phonon-calcs)\n- [IR and Raman spectra](#/gromacs/hands-on/ir-and-raman-spectra)"
         }
       ],
       "footnotes": [],
@@ -9569,8 +9520,8 @@
       "wordCount": 73,
       "readingTimeMin": 1,
       "codeBlockCount": 0,
-      "searchText": "- Convergence test https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/convergence-test.md - scf calculation https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/scf-calculation.md - Structure optimization https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/structure-optimization.md - Density of states https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states.md - pdos ldos https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/pdos-ldos.md - k-resolved dos https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/k-resolved-dos.md - Band structure https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/band-structure.md - properties https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties.md - Charge density - decomposed https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md - Hubbard parameters https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameters.md - DFT+U Calculation https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/dft+u-calculation.md - Hubbard parameter https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameter.md - Effective mass https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/effective-mass.md - density-of-states https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1.md - p-dos https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md - Properties-pp.x https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties-pp.x.md - Phonon calcs https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/phonon-calcs.md - IR and Raman spectra https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/ir-and-raman-spectra.md",
-      "rawMarkdown": "# Hands-on\n\n- [Convergence test](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/convergence-test.md)\n- [scf calculation](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/scf-calculation.md)\n- [Structure optimization](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/structure-optimization.md)\n- [Density of states](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states.md)\n- [pdos ldos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/pdos-ldos.md)\n- [k-resolved dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/k-resolved-dos.md)\n- [Band structure](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/band-structure.md)\n- [properties](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties.md)\n- [Charge density - decomposed](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md)\n- [Hubbard parameters](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameters.md)\n- [DFT+U Calculation](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/dft+u-calculation.md)\n- [Hubbard parameter](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameter.md)\n- [Effective mass](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/effective-mass.md)\n- [density-of-states](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1.md)\n- [p-dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md)\n- [Properties-pp.x](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties-pp.x.md)\n- [Phonon calcs](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/phonon-calcs.md)\n- [IR and Raman spectra](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/ir-and-raman-spectra.md)"
+      "searchText": "- Convergence test #/gromacs/hands-on/convergence-test - scf calculation #/gromacs/hands-on/scf-calculation - Structure optimization #/gromacs/hands-on/structure-optimization - Density of states #/gromacs/hands-on/density-of-states - pdos ldos #/gromacs/hands-on/density-of-states/pdos-ldos - k-resolved dos #/gromacs/hands-on/density-of-states/k-resolved-dos - Band structure #/gromacs/hands-on/band-structure - properties #/gromacs/hands-on/properties - Charge density - decomposed #/gromacs/hands-on/charge-density-decomposed - Hubbard parameters #/gromacs/hands-on/hubbard-parameters - DFT+U Calculation #/gromacs/hands-on/dft+u-calculation - Hubbard parameter #/gromacs/hands-on/hubbard-parameter - Effective mass #/gromacs/hands-on/effective-mass - density-of-states #/gromacs/hands-on/density-of-states-1 - p-dos #/gromacs/hands-on/density-of-states-1/p-dos - Properties-pp.x #/gromacs/hands-on/properties-pp.x - Phonon calcs #/gromacs/hands-on/phonon-calcs - IR and Raman spectra #/gromacs/hands-on/ir-and-raman-spectra",
+      "rawMarkdown": "# Hands-on\n\n- [Convergence test](#/gromacs/hands-on/convergence-test)\n- [scf calculation](#/gromacs/hands-on/scf-calculation)\n- [Structure optimization](#/gromacs/hands-on/structure-optimization)\n- [Density of states](#/gromacs/hands-on/density-of-states)\n- [pdos ldos](#/gromacs/hands-on/density-of-states/pdos-ldos)\n- [k-resolved dos](#/gromacs/hands-on/density-of-states/k-resolved-dos)\n- [Band structure](#/gromacs/hands-on/band-structure)\n- [properties](#/gromacs/hands-on/properties)\n- [Charge density - decomposed](#/gromacs/hands-on/charge-density-decomposed)\n- [Hubbard parameters](#/gromacs/hands-on/hubbard-parameters)\n- [DFT+U Calculation](#/gromacs/hands-on/dft+u-calculation)\n- [Hubbard parameter](#/gromacs/hands-on/hubbard-parameter)\n- [Effective mass](#/gromacs/hands-on/effective-mass)\n- [density-of-states](#/gromacs/hands-on/density-of-states-1)\n- [p-dos](#/gromacs/hands-on/density-of-states-1/p-dos)\n- [Properties-pp.x](#/gromacs/hands-on/properties-pp.x)\n- [Phonon calcs](#/gromacs/hands-on/phonon-calcs)\n- [IR and Raman spectra](#/gromacs/hands-on/ir-and-raman-spectra)"
     },
     "gromacs/hands-on/convergence-test": {
       "id": "gromacs/hands-on/convergence-test",
@@ -9579,7 +9530,6 @@
       "slug": "gromacs/hands-on/convergence-test",
       "title": "Convergence test",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/convergence-test",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -9688,7 +9638,6 @@
       "slug": "gromacs/hands-on/scf-calculation",
       "title": "scf calculation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/scf-calculation",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -9957,7 +9906,6 @@
       "slug": "gromacs/hands-on/structure-optimization",
       "title": "Structure optimization",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/structure-optimization",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10076,7 +10024,6 @@
       "slug": "gromacs/hands-on/density-of-states",
       "title": "Density of states",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10178,7 +10125,6 @@
       "slug": "gromacs/hands-on/density-of-states/pdos-ldos",
       "title": "pdos ldos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/pdos-ldos",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10277,7 +10223,6 @@
       "slug": "gromacs/hands-on/density-of-states/k-resolved-dos",
       "title": "k-resolved dos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states/k-resolved-dos",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10436,7 +10381,6 @@
       "slug": "gromacs/hands-on/band-structure",
       "title": "Band structure",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/band-structure",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10754,7 +10698,6 @@
       "slug": "gromacs/hands-on/properties",
       "title": "properties",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10804,7 +10747,6 @@
       "slug": "gromacs/hands-on/charge-density-decomposed",
       "title": "Charge density - decomposed",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -10898,7 +10840,6 @@
       "slug": "gromacs/hands-on/hubbard-parameters",
       "title": "Hubbard parameters",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameters",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11061,7 +11002,6 @@
       "slug": "gromacs/hands-on/dft+u-calculation",
       "title": "DFT+U Calculation",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/dft+u-calculation",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11219,7 +11159,6 @@
       "slug": "gromacs/hands-on/hubbard-parameter",
       "title": "Hubbard parameter",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/hubbard-parameter",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11392,7 +11331,6 @@
       "slug": "gromacs/hands-on/effective-mass",
       "title": "Effective mass",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/effective-mass",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11610,7 +11548,6 @@
       "slug": "gromacs/hands-on/density-of-states-1",
       "title": "density-of-states",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11624,7 +11561,7 @@
       "blocks": [
         {
           "type": "markdown",
-          "content": "- [p-dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md)"
+          "content": "- [p-dos](#/gromacs/hands-on/density-of-states-1/p-dos)"
         }
       ],
       "footnotes": [],
@@ -11633,8 +11570,8 @@
       "wordCount": 3,
       "readingTimeMin": 1,
       "codeBlockCount": 0,
-      "searchText": "- p-dos https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md",
-      "rawMarkdown": "# density-of-states\n\n- [p-dos](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos.md)"
+      "searchText": "- p-dos #/gromacs/hands-on/density-of-states-1/p-dos",
+      "rawMarkdown": "# density-of-states\n\n- [p-dos](#/gromacs/hands-on/density-of-states-1/p-dos)"
     },
     "gromacs/hands-on/density-of-states-1/p-dos": {
       "id": "gromacs/hands-on/density-of-states-1/p-dos",
@@ -11643,7 +11580,6 @@
       "slug": "gromacs/hands-on/density-of-states-1/p-dos",
       "title": "p-dos",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/density-of-states-1/p-dos",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11834,7 +11770,6 @@
       "slug": "gromacs/hands-on/properties-pp.x",
       "title": "Properties-pp.x",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/properties-pp.x",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -11880,7 +11815,7 @@
         },
         {
           "type": "markdown",
-          "content": "[Decomposed charge density](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md)"
+          "content": "[Decomposed charge density](#/gromacs/hands-on/charge-density-decomposed)"
         },
         {
           "type": "heading",
@@ -12063,8 +11998,8 @@
       "wordCount": 714,
       "readingTimeMin": 4,
       "codeBlockCount": 1,
-      "searchText": "Methodology Run the SCF calculation - pw.x Run the PP calculation using pp.x Decomposed charge density https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md plot_num 0 = electron pseudo- charge density 1 = total potential V bare + V H + V xc 2 = local ionic potential V bare 3 = local density of states at specific energy or grid of energies\\ number of states per volume, in bohr^3, per energy unit, in Ry 4 = local density of electronic entropy 5 = STM images Tersoff and Hamann, PRB 31, 805 1985 https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805 6 = spin polarization rho up -rho down 7 = contribution of selected wavefunction s to the pseudo- charge density. For norm-conserving PPs, |psi|^2 psi =selected wavefunction . Noncollinear case: contribution of the given state to the charge or to the magnetization along the direction indicated by spin component 0 = charge, 1 = x, 2 = y, 3 = z 8 = electron localization function ELF 9 = charge density minus superposition of atomic densities 10 = integrated local density of states ILDOS from emin https://www.quantum-espresso.org/Doc/INPUT PP.html emin to emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax emin, emax in eV if emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax is not specified, emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax = E fermi 11 = the V bare + V H potential 12 = the sawtooth electric field potential if present 13 = the noncollinear magnetization. 17 = all-electron valence charge density can be performed for PAW calculations only requires a very dense real-space grid! 18 = The exchange and correlation magnetic field in the noncollinear case 19 = Reduced density gradient J. Chem. Theory Comput. 7, 625 2011 , doi:10.1021/ct100641a https://doi.org/10.1021/ct100641a Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions see also plot num = 20 20 = Product of the electron density charge and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot plot num = 19 21 = all-electron charge density valence+core . For PAW calculations only; requires a very dense real-space grid. 22 = kinetic energy density for meta-GGA and XDM only 123 = DORI: density overlap regions indicator doi: 10.1021/ct500490b https://doi.org/10.1021/ct500490b Implemented by D. Yang & Q.Liu &INPUTPP prefix = 'F2' outdir = './' filplot = 'F2.dat' ! file \"filplot\" contains the quantity selected by plot_num plot_num=7 kpoint = 1 ! K-point at which the VBM/CBM occurs kband = 1 ! band correspodning to VBM/CBM / &PLOT nfile = 1! the number of data files to read filepp(1) = 'F2.dat'! file containing the quantity to be plotted weight(1) = 1.0 iflag = 3! 3D plot output_format = 5! format suitable for XCRYSDEN (3D, using entire FFT grid) fileout = 'F2.xsf'! name of the file to which the plot is written / iflag 0 = 1D plot of the spherical average 1 = 1D plot 2 = 2D plot 3 = 3D plot 4 = 2D polar plot on a sphere output_format 0 = format suitable for gnuplot 1D 1 = obsolete format no longer supported 2 = format suitable for plotrho 2D 3 = format suitable for XCRYSDEN 2D or user-supplied 3D region 4 = obsolete format no longer supported 5 = format suitable for XCRYSDEN 3D, using entire FFT grid 6 = format as gaussian cube file 3D can be read by many programs 7 = format suitable for gnuplot 2D x, y, f x,y For identifying k-point, use \"verbosity='high' \" input tag and see the .band file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM. Use the .xsf file to visualize the decomposed charge density corresponding to VBM/CBM Charge Density Difference Methodology pw.x --> pp.x calculation of adsorbent+adsorbate system. pw.x --> pp.x calculation of isolated adsorbent in same cell size. pw.x --> pp.x calculation of isolated adsorbate in same cell size. Generate charge density files: .cube or .xsf files. Use Vesta: Edit --> volumetric data to subtract 2 and 3 from 1. Use an isosurface value between 10–30% of the maximum absolute value. Positive values - charge accumulation Negative values - charge depletion Try multiple values e.g., ±0.002, ±0.004, ±0.006 in XCrySDen or VESTA and check which one gives: Clear localization at adsorption sites Balanced visual contrast Suppression of numerical noise",
-      "rawMarkdown": "# Properties-pp.x\n\n## Methodology\n\n{% stepper %}\n{% step %}\nRun the SCF calculation - `pw.x`\n{% endstep %}\n\n{% step %}\nRun the PP calculation using `pp.x`\n{% endstep %}\n{% endstepper %}\n\n[Decomposed charge density](https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/charge-density-decomposed.md)\n\n### `plot_num`\n\n* `0` = electron (pseudo-) charge density\n* `1` = total potential `V_bare + V_H + V_xc`\n* `2` = local ionic potential `V_bare`\n* `3` = local density of states at specific energy or grid of energies\\\n  (number of states per volume, in bohr^3, per energy unit, in Ry)\n* `4` = local density of electronic entropy\n* `5` = STM images\n\n  Tersoff and Hamann, [PRB 31, 805 (1985)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805)\n* `6` = spin polarization (`rho(up)-rho(down)`)\n* `7` = contribution of selected wavefunction(s) to the (pseudo-)charge density.\n\n  For norm-conserving PPs,\n\n  `|psi|^2` (`psi`=selected wavefunction).\n\n  Noncollinear case:\n\n  contribution of the given state to the charge or to the magnetization along the direction indicated by `spin_component` (`0` = charge, `1` = x, `2` = y, `3` = z )\n* `8` = electron localization function (ELF)\n* `9` = charge density minus superposition of atomic densities\n* `10` = integrated local density of states (ILDOS)\n\n  from [emin](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emin) to [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) (emin, emax in eV)\n\n  if [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) is not specified, [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) = `E_fermi`\n* `11` = the `V_bare + V_H` potential\n* `12` = the sawtooth electric field potential (if present)\n* `13` = the noncollinear magnetization.\n* `17` = all-electron valence charge density\n\n  can be performed for PAW calculations only\n\n  requires a very dense real-space grid!\n* `18` = The exchange and correlation magnetic field in the noncollinear case\n* `19` = Reduced density gradient\n\n  ( J. Chem. Theory Comput. 7, 625 (2011), [doi:10.1021/ct100641a](https://doi.org/10.1021/ct100641a) )\n\n  Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions (see also `plot_num = 20`)\n* `20` = Product of the electron density (charge) and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot (`plot_num = 19`)\n* `21` = all-electron charge density (valence+core).\n\n  For PAW calculations only; requires a very dense real-space grid.\n* `22` = kinetic energy density (for meta-GGA and XDM only)\n* `123` = DORI: density overlap regions indicator\n\n  ( [doi: 10.1021/ct500490b](https://doi.org/10.1021/ct500490b)) Implemented by D. Yang & Q.Liu\n\n```\n&INPUTPP\n\nprefix = 'F2'\n\noutdir = './'\n\nfilplot = 'F2.dat'     ! file \"filplot\" contains the quantity selected by plot_num\n\nplot_num=7\n\nkpoint = 1 ! K-point at which the VBM/CBM occurs\n\nkband = 1 ! band correspodning to VBM/CBM\n\n/\n\n&PLOT\n\nnfile = 1! the number of data files to read\n\nfilepp(1) = 'F2.dat'! file containing the quantity to be plotted\n\nweight(1) = 1.0\n\niflag = 3! 3D plot\n\noutput_format = 5! format suitable for XCRYSDEN  (3D, using entire FFT grid)\n\nfileout = 'F2.xsf'! name of the file to which the plot is written\n\n/\n```\n\n### `iflag`\n\n* `0` = 1D plot of the spherical average\n* `1` = 1D plot\n* `2` = 2D plot\n* `3` = 3D plot\n* `4` = 2D polar plot on a sphere\n\n### `output_format`\n\n* `0` = format suitable for gnuplot (1D)\n* `1` = obsolete format no longer supported\n* `2` = format suitable for plotrho (2D)\n* `3` = format suitable for XCRYSDEN (2D or user-supplied 3D region)\n* `4` = obsolete format no longer supported\n* `5` = format suitable for XCRYSDEN (3D, using entire FFT grid)\n* `6` = format as gaussian cube file (3D) (can be read by many programs)\n* `7` = format suitable for gnuplot (2D) x, y, f(x,y)\n\n{% hint style=\"info\" %}\nFor identifying k-point, use `\"verbosity='high' \"` input tag and see the `.band` file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM.\n{% endhint %}\n\n* Use the `.xsf` file to visualize the decomposed charge density corresponding to VBM/CBM\n\n## Charge Density Difference\n\n### Methodology\n\n{% stepper %}\n{% step %}\n`pw.x` --> `pp.x` calculation of (adsorbent+adsorbate) system.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbent in same cell size.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbate in same cell size.\n{% endstep %}\n\n{% step %}\nGenerate charge density files: `.cube` or `.xsf` files.\n{% endstep %}\n\n{% step %}\nUse Vesta: Edit --> volumetric data to subtract 2 and 3 from 1.\n{% endstep %}\n{% endstepper %}\n\n{% hint style=\"info\" %}\nUse an isosurface value between 10–30% of the maximum absolute value.\n\n* Positive values - charge accumulation\n* Negative values - charge depletion\n\nTry multiple values (e.g., ±0.002, ±0.004, ±0.006) in XCrySDen or VESTA and check which one gives:\n\n* Clear localization at adsorption sites\n* Balanced visual contrast\n* Suppression of numerical noise\n  {% endhint %}"
+      "searchText": "Methodology Run the SCF calculation - pw.x Run the PP calculation using pp.x Decomposed charge density #/gromacs/hands-on/charge-density-decomposed plot_num 0 = electron pseudo- charge density 1 = total potential V bare + V H + V xc 2 = local ionic potential V bare 3 = local density of states at specific energy or grid of energies\\ number of states per volume, in bohr^3, per energy unit, in Ry 4 = local density of electronic entropy 5 = STM images Tersoff and Hamann, PRB 31, 805 1985 https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805 6 = spin polarization rho up -rho down 7 = contribution of selected wavefunction s to the pseudo- charge density. For norm-conserving PPs, |psi|^2 psi =selected wavefunction . Noncollinear case: contribution of the given state to the charge or to the magnetization along the direction indicated by spin component 0 = charge, 1 = x, 2 = y, 3 = z 8 = electron localization function ELF 9 = charge density minus superposition of atomic densities 10 = integrated local density of states ILDOS from emin https://www.quantum-espresso.org/Doc/INPUT PP.html emin to emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax emin, emax in eV if emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax is not specified, emax https://www.quantum-espresso.org/Doc/INPUT PP.html emax = E fermi 11 = the V bare + V H potential 12 = the sawtooth electric field potential if present 13 = the noncollinear magnetization. 17 = all-electron valence charge density can be performed for PAW calculations only requires a very dense real-space grid! 18 = The exchange and correlation magnetic field in the noncollinear case 19 = Reduced density gradient J. Chem. Theory Comput. 7, 625 2011 , doi:10.1021/ct100641a https://doi.org/10.1021/ct100641a Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions see also plot num = 20 20 = Product of the electron density charge and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot plot num = 19 21 = all-electron charge density valence+core . For PAW calculations only; requires a very dense real-space grid. 22 = kinetic energy density for meta-GGA and XDM only 123 = DORI: density overlap regions indicator doi: 10.1021/ct500490b https://doi.org/10.1021/ct500490b Implemented by D. Yang & Q.Liu &INPUTPP prefix = 'F2' outdir = './' filplot = 'F2.dat' ! file \"filplot\" contains the quantity selected by plot_num plot_num=7 kpoint = 1 ! K-point at which the VBM/CBM occurs kband = 1 ! band correspodning to VBM/CBM / &PLOT nfile = 1! the number of data files to read filepp(1) = 'F2.dat'! file containing the quantity to be plotted weight(1) = 1.0 iflag = 3! 3D plot output_format = 5! format suitable for XCRYSDEN (3D, using entire FFT grid) fileout = 'F2.xsf'! name of the file to which the plot is written / iflag 0 = 1D plot of the spherical average 1 = 1D plot 2 = 2D plot 3 = 3D plot 4 = 2D polar plot on a sphere output_format 0 = format suitable for gnuplot 1D 1 = obsolete format no longer supported 2 = format suitable for plotrho 2D 3 = format suitable for XCRYSDEN 2D or user-supplied 3D region 4 = obsolete format no longer supported 5 = format suitable for XCRYSDEN 3D, using entire FFT grid 6 = format as gaussian cube file 3D can be read by many programs 7 = format suitable for gnuplot 2D x, y, f x,y For identifying k-point, use \"verbosity='high' \" input tag and see the .band file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM. Use the .xsf file to visualize the decomposed charge density corresponding to VBM/CBM Charge Density Difference Methodology pw.x --> pp.x calculation of adsorbent+adsorbate system. pw.x --> pp.x calculation of isolated adsorbent in same cell size. pw.x --> pp.x calculation of isolated adsorbate in same cell size. Generate charge density files: .cube or .xsf files. Use Vesta: Edit --> volumetric data to subtract 2 and 3 from 1. Use an isosurface value between 10–30% of the maximum absolute value. Positive values - charge accumulation Negative values - charge depletion Try multiple values e.g., ±0.002, ±0.004, ±0.006 in XCrySDen or VESTA and check which one gives: Clear localization at adsorption sites Balanced visual contrast Suppression of numerical noise",
+      "rawMarkdown": "# Properties-pp.x\n\n## Methodology\n\n{% stepper %}\n{% step %}\nRun the SCF calculation - `pw.x`\n{% endstep %}\n\n{% step %}\nRun the PP calculation using `pp.x`\n{% endstep %}\n{% endstepper %}\n\n[Decomposed charge density](#/gromacs/hands-on/charge-density-decomposed)\n\n### `plot_num`\n\n* `0` = electron (pseudo-) charge density\n* `1` = total potential `V_bare + V_H + V_xc`\n* `2` = local ionic potential `V_bare`\n* `3` = local density of states at specific energy or grid of energies\\\n  (number of states per volume, in bohr^3, per energy unit, in Ry)\n* `4` = local density of electronic entropy\n* `5` = STM images\n\n  Tersoff and Hamann, [PRB 31, 805 (1985)](https://journals.aps.org/prb/abstract/10.1103/PhysRevB.31.805)\n* `6` = spin polarization (`rho(up)-rho(down)`)\n* `7` = contribution of selected wavefunction(s) to the (pseudo-)charge density.\n\n  For norm-conserving PPs,\n\n  `|psi|^2` (`psi`=selected wavefunction).\n\n  Noncollinear case:\n\n  contribution of the given state to the charge or to the magnetization along the direction indicated by `spin_component` (`0` = charge, `1` = x, `2` = y, `3` = z )\n* `8` = electron localization function (ELF)\n* `9` = charge density minus superposition of atomic densities\n* `10` = integrated local density of states (ILDOS)\n\n  from [emin](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emin) to [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) (emin, emax in eV)\n\n  if [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) is not specified, [emax](https://www.quantum-espresso.org/Doc/INPUT_PP.html#emax) = `E_fermi`\n* `11` = the `V_bare + V_H` potential\n* `12` = the sawtooth electric field potential (if present)\n* `13` = the noncollinear magnetization.\n* `17` = all-electron valence charge density\n\n  can be performed for PAW calculations only\n\n  requires a very dense real-space grid!\n* `18` = The exchange and correlation magnetic field in the noncollinear case\n* `19` = Reduced density gradient\n\n  ( J. Chem. Theory Comput. 7, 625 (2011), [doi:10.1021/ct100641a](https://doi.org/10.1021/ct100641a) )\n\n  Set the isosurface between 0.3 and 0.6 to plot thenon-covalent interactions (see also `plot_num = 20`)\n* `20` = Product of the electron density (charge) and the secondeigenvalue of the electron-density Hessian matrix; used to colorize the RDG plot (`plot_num = 19`)\n* `21` = all-electron charge density (valence+core).\n\n  For PAW calculations only; requires a very dense real-space grid.\n* `22` = kinetic energy density (for meta-GGA and XDM only)\n* `123` = DORI: density overlap regions indicator\n\n  ( [doi: 10.1021/ct500490b](https://doi.org/10.1021/ct500490b)) Implemented by D. Yang & Q.Liu\n\n```\n&INPUTPP\n\nprefix = 'F2'\n\noutdir = './'\n\nfilplot = 'F2.dat'     ! file \"filplot\" contains the quantity selected by plot_num\n\nplot_num=7\n\nkpoint = 1 ! K-point at which the VBM/CBM occurs\n\nkband = 1 ! band correspodning to VBM/CBM\n\n/\n\n&PLOT\n\nnfile = 1! the number of data files to read\n\nfilepp(1) = 'F2.dat'! file containing the quantity to be plotted\n\nweight(1) = 1.0\n\niflag = 3! 3D plot\n\noutput_format = 5! format suitable for XCRYSDEN  (3D, using entire FFT grid)\n\nfileout = 'F2.xsf'! name of the file to which the plot is written\n\n/\n```\n\n### `iflag`\n\n* `0` = 1D plot of the spherical average\n* `1` = 1D plot\n* `2` = 2D plot\n* `3` = 3D plot\n* `4` = 2D polar plot on a sphere\n\n### `output_format`\n\n* `0` = format suitable for gnuplot (1D)\n* `1` = obsolete format no longer supported\n* `2` = format suitable for plotrho (2D)\n* `3` = format suitable for XCRYSDEN (2D or user-supplied 3D region)\n* `4` = obsolete format no longer supported\n* `5` = format suitable for XCRYSDEN (3D, using entire FFT grid)\n* `6` = format as gaussian cube file (3D) (can be read by many programs)\n* `7` = format suitable for gnuplot (2D) x, y, f(x,y)\n\n{% hint style=\"info\" %}\nFor identifying k-point, use `\"verbosity='high' \"` input tag and see the `.band` file form in which the eigenvalues at each k-point are written. From that, you can get a k-point and see the xmgrace file to identify the k-band corresponding to VBM and CBM.\n{% endhint %}\n\n* Use the `.xsf` file to visualize the decomposed charge density corresponding to VBM/CBM\n\n## Charge Density Difference\n\n### Methodology\n\n{% stepper %}\n{% step %}\n`pw.x` --> `pp.x` calculation of (adsorbent+adsorbate) system.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbent in same cell size.\n{% endstep %}\n\n{% step %}\n`pw.x` --> `pp.x` calculation of isolated adsorbate in same cell size.\n{% endstep %}\n\n{% step %}\nGenerate charge density files: `.cube` or `.xsf` files.\n{% endstep %}\n\n{% step %}\nUse Vesta: Edit --> volumetric data to subtract 2 and 3 from 1.\n{% endstep %}\n{% endstepper %}\n\n{% hint style=\"info\" %}\nUse an isosurface value between 10–30% of the maximum absolute value.\n\n* Positive values - charge accumulation\n* Negative values - charge depletion\n\nTry multiple values (e.g., ±0.002, ±0.004, ±0.006) in XCrySDen or VESTA and check which one gives:\n\n* Clear localization at adsorption sites\n* Balanced visual contrast\n* Suppression of numerical noise\n  {% endhint %}"
     },
     "gromacs/hands-on/phonon-calcs": {
       "id": "gromacs/hands-on/phonon-calcs",
@@ -12073,7 +12008,6 @@
       "slug": "gromacs/hands-on/phonon-calcs",
       "title": "Phonon calcs",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/phonon-calcs",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",
@@ -12539,7 +12473,6 @@
       "slug": "gromacs/hands-on/ir-and-raman-spectra",
       "title": "IR and Raman spectra",
       "description": "",
-      "sourceUrl": "https://laser-5.gitbook.io/laser-docs/gromacs/hands-on/ir-and-raman-spectra",
       "breadcrumbs": [
         {
           "id": "gromacs/hands-on",

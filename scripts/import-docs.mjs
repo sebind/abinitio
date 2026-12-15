@@ -153,6 +153,22 @@ function stripLlmBanner(md) {
   );
 }
 
+function rewriteInternalLinks(md) {
+  return md.replace(
+    /https?:\/\/laser-5\.gitbook\.io\/laser-docs\/([^\s)"'<>]+)/g,
+    (_, rawPath) => {
+      const cleaned = rawPath.replace(/\.md$/, '').replace(/\/$/, '');
+      if (cleaned.startsWith('gromacs/')) {
+        return `#/gromacs/${cleaned.slice('gromacs/'.length)}`;
+      }
+      if (cleaned === 'gromacs') {
+        return '#/gromacs/gromacs';
+      }
+      return `#/quantum-espresso/${cleaned}`;
+    }
+  );
+}
+
 function cleanPageMarkdown(raw) {
   let md = raw.replace(/\r\n/g, '\n');
   // Replace stray \r followed by backslash or space (artifact from PDF copy-paste in original GitBook)
@@ -161,6 +177,7 @@ function cleanPageMarkdown(raw) {
   md = stripLlmBanner(md);
   // Decode &#x20; outside code blocks
   md = md.replace(/&#x20;/g, ' ');
+  md = rewriteInternalLinks(md);
   return md.trim();
 }
 
@@ -672,7 +689,6 @@ async function run() {
         slug: p.slug,
         title: p.title,
         description: p.description || '',
-        sourceUrl: p.url.replace(/\.md$/, ''),
         breadcrumbs,
         blocks,
         footnotes: nonEmptyFootnotes,
@@ -690,8 +706,7 @@ async function run() {
   const output = {
     site: {
       title: 'LASER Docs',
-      tagline: 'Computational Materials Science & Molecular Dynamics Tutorial Notebooks',
-      sourceUrl: 'https://laser-5.gitbook.io/laser-docs'
+      tagline: 'Computational Materials Science & Molecular Dynamics Tutorial Notebooks'
     },
     notebooks,
     pages: pagesMap

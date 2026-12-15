@@ -4,7 +4,6 @@ import {
   Check,
   CheckCircle2,
   Copy,
-  ExternalLink,
   FileCode2,
   List,
   Printer,
@@ -170,16 +169,6 @@ export const TableOfContents: React.FC<TableOfContentsProps> = ({
               <Printer size={14} aria-hidden="true" />
               <span>Print / Save PDF</span>
             </button>
-
-            <a
-              href={page.sourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="toc-action-btn"
-            >
-              <ExternalLink size={14} aria-hidden="true" />
-              <span>View source GitBook</span>
-            </a>
           </div>
         </div>
       </div>

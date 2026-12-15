@@ -374,13 +374,7 @@ export const App: React.FC = () => {
             </nav>
 
             <footer className="doc-footer">
-              <span>
-                Content sourced from{' '}
-                <a href={docsDb.site.sourceUrl} target="_blank" rel="noopener noreferrer">
-                  LASER Docs
-                </a>
-                .
-              </span>
+              <span>{docsDb.site.title} — {docsDb.site.tagline}</span>
               <span>
                 {activeNotebook.title} · Page {currentIndex + 1} of {activeNotebook.pageCount}
               </span>

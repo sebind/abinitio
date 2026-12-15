@@ -1,6 +1,6 @@
 # LASER Docs — Computational Physics & MD Tutorial Notebooks
 
-An interactive, GitBook-style documentation platform for **Quantum ESPRESSO** (DFT, PWscf, PWTK, Phonons, Yambo, EPW, Thermo_PW, BoltzTraP2) and **GROMACS** (Molecular Dynamics, ACPYPE topology, workflows & analysis), sourced from [LASER Docs](https://laser-5.gitbook.io/laser-docs).
+An interactive tutorial documentation platform for **Quantum ESPRESSO** (DFT, PWscf, PWTK, Phonons, Yambo, EPW, Thermo_PW, BoltzTraP2) and **GROMACS** (Molecular Dynamics, ACPYPE topology, workflows & analysis).
 
 **Live Site:** https://sebind.github.io/abinitio/
 

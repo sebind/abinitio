@@ -126,7 +126,6 @@ export interface PageData {
   slug: string;
   title: string;
   description: string;
-  sourceUrl: string;
   breadcrumbs: BreadcrumbItem[];
   blocks: DocBlock[];
   footnotes: FootnoteItem[];
@@ -143,7 +142,6 @@ export interface DocsDatabase {
   site: {
     title: string;
     tagline: string;
-    sourceUrl: string;
   };
   notebooks: Notebook[];
   pages: Record<string, PageData>;
