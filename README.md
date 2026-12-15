@@ -6,7 +6,7 @@ An interactive tutorial documentation platform for **Quantum ESPRESSO** (DFT, PW
 
 ## Features
 
-- **Top Notebook Switcher Dropdown**: Instantly switch between **QuantumESPRESSO** (43 pages) and **GROMACS** (23 pages) with remembered per-notebook page state.
+- **Top Notebook Switcher Dropdown**: Instantly switch between **Quantum ESPRESSO** (43 pages) and **GROMACS** (4 pages) with remembered per-notebook page state.
 - **Rich Code Formatting & Interactive Code Blocks**:
   - Custom syntax highlighting for **Quantum ESPRESSO** (`.in` namelists & cards) and **GROMACS** (`.mdp`), plus **Bash**, **Tcl/PWTK**, **Python**, **Fortran**, and **YAML**.
   - One-click **Copy**, **Download** as ready-to-run input files, **in-place Edit/Customize** before copying or downloading, **Line Numbers**, **Word Wrap**, **Highlighted Lines**, and **Collapse/Expand**.

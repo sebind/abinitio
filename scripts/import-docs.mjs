@@ -616,18 +616,20 @@ async function run() {
       icon: 'book'
     };
 
-    const secManifestPages = sec.pages.map((p) => {
-      const rel = p.url.replace('https://laser-5.gitbook.io/laser-docs/', '');
-      const slug = rel.replace(/\.md$/, '');
-      const id = `${meta.id}/${slug.replace(/^gromacs\//, '')}`;
-      return {
-        ...p,
-        rel,
-        slug,
-        id,
-        title: unescapeGitBookText(p.title)
-      };
-    });
+    const secManifestPages = sec.pages
+      .map((p) => {
+        const rel = p.url.replace('https://laser-5.gitbook.io/laser-docs/', '');
+        const slug = rel.replace(/\.md$/, '');
+        const id = `${meta.id}/${slug.replace(/^gromacs\//, '')}`;
+        return {
+          ...p,
+          rel,
+          slug,
+          id,
+          title: unescapeGitBookText(p.title)
+        };
+      })
+      .filter((p) => !(meta.id === 'gromacs' && (p.id === 'gromacs/hands-on' || p.id.startsWith('gromacs/hands-on/'))));
 
     const tree = buildNavTree(secManifestPages);
     const flatOrder = secManifestPages.map(p => p.id);
