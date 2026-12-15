@@ -1,11 +1,8 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
-  Atom,
-  BookOpen,
   CheckCircle2,
   ChevronRight,
   Filter,
-  FlaskConical,
   X,
 } from 'lucide-react';
 import type { NavNode, Notebook } from '../types/docs';
@@ -277,14 +274,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 className={`mobile-nb-pill ${nb.id === activeNotebook.id ? 'is-active' : ''}`}
                 onClick={() => onSelectNotebook(nb.id)}
               >
-                {nb.icon === 'atom' ? (
-                  <Atom size={14} aria-hidden="true" />
-                ) : nb.icon === 'molecules' ? (
-                  <FlaskConical size={14} aria-hidden="true" />
-                ) : (
-                  <BookOpen size={14} aria-hidden="true" />
-                )}
-                <span>{nb.title}</span>
+                <span>{nb.displayTitle}</span>
               </button>
             ))}
           </div>

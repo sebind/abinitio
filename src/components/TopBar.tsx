@@ -1,11 +1,8 @@
 import React, { useRef } from 'react';
 import {
-  Atom,
-  BookOpen,
   Bookmark,
   Check,
   ChevronDown,
-  FlaskConical,
   Menu,
   Moon,
   Search,
@@ -27,12 +24,6 @@ interface TopBarProps {
   onSelectPage: (pageId: string) => void;
   onRemoveBookmark: (pageId: string) => void;
   readingProgress: number;
-}
-
-function NotebookIcon({ icon, size = 16 }: { icon: string; size?: number }) {
-  if (icon === 'atom') return <Atom size={size} aria-hidden="true" />;
-  if (icon === 'molecules') return <FlaskConical size={size} aria-hidden="true" />;
-  return <BookOpen size={size} aria-hidden="true" />;
 }
 
 export const TopBar: React.FC<TopBarProps> = ({
@@ -115,18 +106,14 @@ export const TopBar: React.FC<TopBarProps> = ({
 
           <span className="top-bar-divider" aria-hidden="true">/</span>
 
-          {/* Notebook Dropdown Trigger (GitBook Space Switcher) */}
+          {/* Notebook Dropdown Trigger */}
           <button
             type="button"
             className={`notebook-trigger notebook-accent-${activeNotebook.id}`}
             popoverTarget="notebook-switcher-popover"
-            aria-label={`Select notebook. Current notebook: ${activeNotebook.title}`}
+            aria-label={`Select notebook. Current notebook: ${activeNotebook.displayTitle}`}
           >
-            <span className="notebook-trigger-icon">
-              <NotebookIcon icon={activeNotebook.icon} size={15} />
-            </span>
-            <span className="notebook-trigger-name">{activeNotebook.title}</span>
-            <span className="notebook-trigger-count">{activeNotebook.pageCount}</span>
+            <span className="notebook-trigger-name">{activeNotebook.displayTitle}</span>
             <ChevronDown size={15} className="notebook-trigger-chevron" aria-hidden="true" />
           </button>
 
@@ -137,10 +124,6 @@ export const TopBar: React.FC<TopBarProps> = ({
             {...({ popover: 'auto' } as React.HTMLAttributes<HTMLDivElement>)}
             className="anchored-popover notebook-popover"
           >
-            <div className="popover-header">
-              <span className="popover-kicker">Select Notebook</span>
-              <span className="popover-meta">{notebooks.length} spaces</span>
-            </div>
             <div className="notebook-options">
               {notebooks.map((nb) => {
                 const isActive = nb.id === activeNotebook.id;
@@ -152,20 +135,10 @@ export const TopBar: React.FC<TopBarProps> = ({
                     aria-current={isActive ? 'true' : undefined}
                     onClick={() => handleChooseNotebook(nb.id)}
                   >
-                    <span className="notebook-option-icon">
-                      <NotebookIcon icon={nb.icon} size={18} />
-                    </span>
-                    <span className="notebook-option-body">
-                      <span className="notebook-option-top">
-                        <span className="notebook-option-title">{nb.title}</span>
-                        <span className="notebook-option-badge">{nb.badge}</span>
-                      </span>
-                      <span className="notebook-option-sub">{nb.subtitle}</span>
-                      <span className="notebook-option-pages">{nb.pageCount} tutorial pages</span>
-                    </span>
+                    <span className="notebook-option-title">{nb.displayTitle}</span>
                     {isActive && (
                       <span className="notebook-option-check" aria-hidden="true">
-                        <Check size={16} />
+                        <Check size={15} />
                       </span>
                     )}
                   </button>

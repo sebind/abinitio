@@ -392,6 +392,8 @@ a {
 
 .notebook-popover {
   position-anchor: --notebook-trigger;
+  width: 215px;
+  padding: 6px;
 }
 
 .bookmarks-popover {
@@ -446,10 +448,11 @@ a {
 .notebook-option {
   width: 100%;
   display: flex;
-  align-items: flex-start;
-  gap: 11px;
-  padding: 10px 10px;
-  border-radius: var(--radius-md);
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
   border: 1px solid transparent;
   background: transparent;
   text-align: left;
@@ -534,7 +537,8 @@ a {
 
 .notebook-option-check {
   color: var(--accent);
-  margin-top: 4px;
+  display: inline-flex;
+  align-items: center;
   flex-shrink: 0;
 }
 
