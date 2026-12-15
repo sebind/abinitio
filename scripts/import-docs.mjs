@@ -631,8 +631,37 @@ async function run() {
       })
       .filter((p) => !(meta.id === 'gromacs' && (p.id === 'gromacs/hands-on' || p.id.startsWith('gromacs/hands-on/'))));
 
-    const tree = buildNavTree(secManifestPages);
-    const flatOrder = secManifestPages.map(p => p.id);
+    let tree = buildNavTree(secManifestPages);
+    if (meta.id === 'quantum-espresso') {
+      const moveIds = [
+        'quantum-espresso/lattice-const_bulk-modulus',
+        'quantum-espresso/vib-mol-spectra'
+      ];
+      const movedNodes = [];
+      tree = tree.filter((node) => {
+        if (moveIds.includes(node.id)) {
+          movedNodes.push(node);
+          return false;
+        }
+        return true;
+      });
+      const pwtkNode = tree.find((n) => n.id === 'quantum-espresso/pwtk-workflows');
+      if (pwtkNode) {
+        for (const id of moveIds) {
+          const found = movedNodes.find((n) => n.id === id);
+          if (found) pwtkNode.children.push(found);
+        }
+      }
+    }
+
+    const flatOrder = [];
+    const flattenTree = (nodes) => {
+      for (const n of nodes) {
+        flatOrder.push(n.id);
+        if (n.children.length > 0) flattenTree(n.children);
+      }
+    };
+    flattenTree(tree);
 
     notebooks.push({
       ...meta,

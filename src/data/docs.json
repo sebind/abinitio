@@ -224,6 +224,20 @@
               "title": "Visualize",
               "description": "",
               "children": []
+            },
+            {
+              "id": "quantum-espresso/lattice-const_bulk-modulus",
+              "slug": "lattice-const_bulk-modulus",
+              "title": "Lattice const_Bulk modulus",
+              "description": "",
+              "children": []
+            },
+            {
+              "id": "quantum-espresso/vib-mol-spectra",
+              "slug": "vib-mol-spectra",
+              "title": "Vib-Mol-Spectra",
+              "description": "",
+              "children": []
             }
           ]
         },
@@ -242,13 +256,6 @@
           "children": []
         },
         {
-          "id": "quantum-espresso/lattice-const_bulk-modulus",
-          "slug": "lattice-const_bulk-modulus",
-          "title": "Lattice const_Bulk modulus",
-          "description": "",
-          "children": []
-        },
-        {
           "id": "quantum-espresso/optical-ppts-epsilon.x",
           "slug": "optical-ppts-epsilon.x",
           "title": "Optical ppts: epsilon.x",
@@ -259,13 +266,6 @@
           "id": "quantum-espresso/elastic-exciting",
           "slug": "elastic-exciting",
           "title": "ElaStic@exciting",
-          "description": "",
-          "children": []
-        },
-        {
-          "id": "quantum-espresso/vib-mol-spectra",
-          "slug": "vib-mol-spectra",
-          "title": "Vib-Mol-Spectra",
           "description": "",
           "children": []
         },
@@ -351,12 +351,12 @@
         "quantum-espresso/pwtk-workflows/pdos-ldos",
         "quantum-espresso/pwtk-workflows/basics",
         "quantum-espresso/pwtk-workflows/visualize",
+        "quantum-espresso/lattice-const_bulk-modulus",
+        "quantum-espresso/vib-mol-spectra",
         "quantum-espresso/tools-for-qe",
         "quantum-espresso/td-dft-organic-molecule",
-        "quantum-espresso/lattice-const_bulk-modulus",
         "quantum-espresso/optical-ppts-epsilon.x",
         "quantum-espresso/elastic-exciting",
-        "quantum-espresso/vib-mol-spectra",
         "quantum-espresso/thermo_pw",
         "quantum-espresso/thermo_pw/hands-on",
         "quantum-espresso/boltztrap2",
@@ -6598,6 +6598,10 @@
       "description": "",
       "breadcrumbs": [
         {
+          "id": "quantum-espresso/pwtk-workflows",
+          "title": "PWTK-workflows"
+        },
+        {
           "id": "quantum-espresso/lattice-const_bulk-modulus",
           "title": "Lattice const_Bulk modulus"
         }
@@ -7025,6 +7029,10 @@
       "title": "Vib-Mol-Spectra",
       "description": "",
       "breadcrumbs": [
+        {
+          "id": "quantum-espresso/pwtk-workflows",
+          "title": "PWTK-workflows"
+        },
         {
           "id": "quantum-espresso/vib-mol-spectra",
           "title": "Vib-Mol-Spectra"
