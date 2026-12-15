@@ -86,10 +86,14 @@ const TreeBranch: React.FC<TreeBranchProps> = ({
                 aria-current={isActive ? 'page' : undefined}
                 onClick={(e) => {
                   e.preventDefault();
-                  onSelectPage(node.id);
-                  if (hasChildren && !expandedIds.has(node.id)) {
-                    onToggleExpand(node.id);
+                  if (hasChildren) {
+                    if (isActive) {
+                      onToggleExpand(node.id);
+                    } else if (!expandedIds.has(node.id)) {
+                      onToggleExpand(node.id);
+                    }
                   }
+                  onSelectPage(node.id);
                 }}
               >
                 <span className="nav-link-text">{node.title}</span>
@@ -144,28 +148,26 @@ export const Sidebar: React.FC<SidebarProps> = ({
 }) => {
   const [filterText, setFilterText] = useState('');
   const [expandedIds, setExpandedIds] = useState<Set<string>>(() => {
-    const initial = new Set<string>();
-    // Auto-expand top-level folders like Hands-on and PWTK-workflows for easy discovery
-    for (const node of activeNotebook.tree) {
-      if (node.children.length > 0) initial.add(node.id);
-    }
-    return initial;
+    const ancestors = collectAncestorIds(activeNotebook.tree, activePageId) || [];
+    return new Set(ancestors);
   });
 
-  // Expand ancestors whenever active page or notebook changes
+  // Reset collapsed state when switching notebooks, expanding only ancestors of deep-linked subpages
   useEffect(() => {
     const ancestors = collectAncestorIds(activeNotebook.tree, activePageId) || [];
+    setExpandedIds(new Set(ancestors));
+  }, [activeNotebook.id]);
+
+  // If user navigates to a subpage (e.g. via search or next/prev), expand its ancestors so it's visible
+  useEffect(() => {
+    const ancestors = collectAncestorIds(activeNotebook.tree, activePageId) || [];
+    if (ancestors.length === 0) return;
     setExpandedIds((prev) => {
       const next = new Set(prev);
-      for (const node of activeNotebook.tree) {
-        if (node.children.length > 0 && node.title.toLowerCase() === 'hands-on') {
-          next.add(node.id);
-        }
-      }
       for (const id of ancestors) next.add(id);
       return next;
     });
-  }, [activeNotebook, activePageId]);
+  }, [activeNotebook.tree, activePageId]);
 
   const filteredTree = useMemo(
     () => filterNavTree(activeNotebook.tree, filterText),
